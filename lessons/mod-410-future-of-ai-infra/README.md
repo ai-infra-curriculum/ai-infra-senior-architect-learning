@@ -1102,40 +1102,27 @@ that it requires model-specific optimization. Produce:
   interconnection-queue reports and capacity-market
   outlooks; equivalent published materials from TenneT,
   50Hertz, RTE, National Grid ESO; TEPCO, KEPCO
-  <!-- needs-research: refresh the ISO interconnection-
-  queue and capacity-market reports at time of use -->
 - FERC Order 2023 (interconnection-queue reform) and
   subsequent FERC orders relevant to large-load
   interconnection — read for the regulatory trajectory
   on datacenter grid access
-  <!-- needs-research: refresh FERC large-load
-  interconnection posture at time of use -->
 - NRC published materials on SMR licensing, the NuScale,
   X-energy, Kairos, GE Hitachi BWRX-300, Westinghouse AP300,
   TerraPower Natrium, Oklo, and other SMR vendor status,
   the hyperscaler-nuclear PPA announcements (Microsoft-
   Constellation Three Mile Island, Amazon-Talen Susquehanna,
   Google-Kairos)
-  <!-- needs-research: refresh the SMR licensing posture,
-  the hyperscaler-nuclear PPA landscape, and the realistic
-  commercial-operation timelines at time of use -->
 - Uptime Institute *Global Data Center Survey* and related
   annual publications — read for the sector-practice
   trajectory and the realistic deployment pattern
-  <!-- needs-research: refresh the Uptime Institute survey
-  corpus at time of use -->
 - WRI Aqueduct and UN WWAP water-stress-mapping materials
   — read specifically for datacenter-siting implications
   (reinforced from MOD-406)
-  <!-- needs-research: refresh the water-stress-mapping
-  corpus at time of use -->
 - IFRS S1 / S2 (climate-related disclosures), CSRD and
   ESRS E1 (EU corporate sustainability reporting on
   climate), US SEC climate-disclosure rule status — read
   as the disclosure envelope the organization operates in
   (reinforced from MOD-406)
-  <!-- needs-research: refresh the climate-disclosure
-  regime status at time of use -->
 - Daniel Yergin — *The New Map* (background on the
   intersection of energy, geopolitics, and industrial
   strategy as it applies to AI-infrastructure siting)
@@ -1197,19 +1184,13 @@ roadmap document (10-12 pages) covering:
   Qwen / Alibaba, Hugging Face, AI2 — read for the stated
   trajectory on scaling, reasoning, agentic systems, and
   evaluation (reinforced from MOD-404 and MOD-409)
-  <!-- needs-research: refresh the frontier-lab research-
-  blog corpus at time of use -->
 - NeurIPS, ICML, ICLR, FAccT, ACL most-recent accepted
   papers on scaling laws, test-time compute, reasoning,
   agentic systems, memory and context — read for the
   academic baseline against the industry stated trajectory
-  <!-- needs-research: refresh the academic-conference
-  paper corpus at time of use -->
 - Chip Huyen — *AI Engineering* (the practitioner reference
   on the full engineering stack for the current and near-
   horizon model generation)
-  <!-- needs-research: confirm current edition at time of
-  use -->
 - Lilian Weng — *Lil'Log* essays on reasoning, agents,
   evaluation, and the research-trajectory landscape
 - Jason Wei, Andrej Karpathy, Eugene Yan, Nathan Lambert,
@@ -1221,13 +1202,9 @@ roadmap document (10-12 pages) covering:
   ARC-AGI, MMLU-Pro, HLE, and successor-benchmark
   publications — read as the operational evaluation
   corpus (reinforced from MOD-404 and MOD-409)
-  <!-- needs-research: refresh the agentic-and-reasoning-
-  benchmark landscape at time of use -->
 - AISI (US) and AISI-UK published evaluations and
   methodology notes — read as the public-sector evaluation
   baseline (reinforced from MOD-405)
-  <!-- needs-research: refresh AISI published materials at
-  time of use -->
 
 **Case Study:** The organization's product roadmap over
 the next 18 months depends on two specific capability
@@ -1298,48 +1275,34 @@ document (10-12 pages) covering:
 - Dan Wang — annual letter and ongoing writing on Chinese
   industrial policy — read for the "what the state-driven
   development model actually produces" discipline
-  <!-- needs-research: refresh the state of Dan Wang's and
-  equivalent industrial-policy writing at time of use -->
 - Daniel Yergin — *The New Map* (reinforced from Week 3;
   the energy-and-geopolitics frame)
 - BIS most-recent AI-and-advanced-computing rules and
   commentary; OFAC AI-adjacent sanctions materials; EU
   Dual-Use Regulation; UK Export Control Joint Unit
   guidance; METI materials
-  <!-- needs-research: refresh the export-control rule
-  corpus at time of use -->
 - EU Regulation 2024/1689 (EU AI Act) implementing-act
   and delegated-act consultations, European AI Office
   published materials, CEN-CENELEC JTC 21 published
   materials
-  <!-- needs-research: refresh the EU AI Act implementation
-  landscape at time of use -->
 - NIST AI 100-1 and 600-1, AISI (US) and AISI-UK published
   materials, OECD AI Policy Observatory corpus, G7
   Hiroshima AI Process documents, Council of Europe AI
   Framework Convention, UN AI Advisory Body final report
   and successor outputs (reinforced from MOD-405 and
   MOD-409)
-  <!-- needs-research: refresh the international AI-
-  governance corpus at time of use -->
 - US state AI law primary sources (Colorado AI Act, Texas
   TRAIGA, California AB 2013 / SB 942 / ADMT, Illinois
   BIPA, NYC Local Law 144) and the sector-specific state-
   regulator corpora (reinforced from MOD-405 and MOD-409)
-  <!-- needs-research: refresh the US state AI law
-  effective-date and rulemaking docket at time of use -->
 - Published hyperscaler earnings calls, 10-K/10-Q filings,
   investor-day presentations, and equity-analyst notes on
   AI capex and depreciation posture
-  <!-- needs-research: refresh the hyperscaler financial
-  disclosure corpus at time of use -->
 - AI-industry litigation docket primary sources — NYT v.
   OpenAI, Authors Guild v. OpenAI, Andersen v. Stability AI
   and equivalents, Getty v. Stability AI, EU music-publisher
   training-data cases, the competition-authority AI docket
   (FTC, DOJ, EC, CMA, BKartA)
-  <!-- needs-research: refresh the AI-industry litigation
-  docket at time of use -->
 
 **Scenario:** A new US administration announces a
 substantial expansion of the BIS AI-diffusion framework
@@ -1447,20 +1410,14 @@ document (12-15 pages) covering:
   Economics of Artificial Intelligence conference corpus
   — read for the empirical baseline on AI augmentation
   and automation
-  <!-- needs-research: refresh the AI-and-labor-economics
-  corpus at time of use -->
 - OECD, World Economic Forum, McKinsey Global Institute,
   Goldman Sachs, Anthropic Economic Index publications on
   the AI-workforce trajectory — read critically for the
   "what is evidence vs. what is extrapolation" distinction
-  <!-- needs-research: refresh the AI-workforce-trajectory
-  publication corpus at time of use -->
 - Published organization-form experiments from AI-native
   companies — the "small team, heavy augmentation"
   pattern as described publicly by frontier-lab and AI-
   tooling-company leadership
-  <!-- needs-research: refresh the AI-native-organizational-
-  form public-writing landscape at time of use -->
 - Gary Klein, HBR — "Performing a Project Premortem"
   (reinforced from MOD-402, MOD-404, MOD-406, MOD-407,
   MOD-408, MOD-409, and Week 1 of this module; applied
@@ -1964,25 +1921,15 @@ away triggers, and the same measurement regime.
      investor-day presentations; TSMC, Samsung Foundry,
      Intel Foundry most-recent earnings calls and
      technology-symposium presentations
-     <!-- needs-research: refresh the hyperscaler, silicon,
-     and fab earnings and investor-day corpus at time of
-     use -->
    - ISSCC, Hot Chips, Hot Interconnects, VLSI Symposium,
      NeurIPS, ICML, ICLR, FAccT, ACL most-recent accepted
      proceedings
-     <!-- needs-research: refresh the technical-conference
-     proceedings relevant to the planning cycle at time of
-     use -->
    - SemiAnalysis, The Information, Stratechery, Bloomberg
      Supply Lines, Nikkei Asia semiconductor coverage —
      read for the current trajectory against the stated
      roadmap
-     <!-- needs-research: confirm the current reputable
-     semiconductor-analyst corpus at time of use -->
    - MLCommons MLPerf Training, Inference, HPC, Storage, and
      AILuminate result sets
-     <!-- needs-research: refresh the MLPerf result-set
-     landscape at time of use -->
    - Frontier-lab research blogs and research papers from
      Anthropic, OpenAI, Google DeepMind, Meta FAIR / GenAI,
      Microsoft Research AI, Mistral, Cohere, xAI, DeepSeek,
