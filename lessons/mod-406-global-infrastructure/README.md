@@ -468,11 +468,12 @@ By the end of this module, you will be able to:
     - Sovereign cloud mandate — a jurisdiction requires AI
       services for regulated sectors to run on an in-country
       sovereign operator
-    - Regional cloud outage spanning a cascading failure (Azure
-      2024, AWS 2017, GCP 2020 as teaching cases)
-      <!-- needs-research: refresh the list of significant
-      multi-hour multi-region hyperscaler incidents with
-      published post-mortems -->
+    - Regional cloud outage spanning a cascading failure
+      (AWS us-east-1 Oct 2025 ~14.5 h DNS-race incident, Azure
+      Front Door global outage 29 Oct 2025 ~8.5 h, Azure
+      Traffic Manager / storage incident 13 Nov 2024 across
+      ~34 regions, GCP Spanner-origin API outage 12 Jun 2025,
+      with AWS 2017 and GCP 2020 as older teaching cases)
     - Nation-state-level disruption — regional conflict, physical
       cable cut, embargo
 
@@ -558,24 +559,32 @@ mod-406-global-infrastructure/
 - US export controls as the ambient constraint on every global
   AI deployment plan — BIS performance thresholds, Entity List
   mechanics, Foreign Direct Product Rule, Validated End User
-  <!-- needs-research: cite the current BIS final rule text and
-  any pending or proposed updates at time of use -->
+  (operating baseline as of late 2026: the October 2022 and
+  October 2023 advanced-computing IC controls plus the November
+  2026 BIS interim final rule *Addressing Remote Access to
+  Advanced Semiconductors*, 91 FR, 19 Nov 2026, which formally
+  rescinded the January 2025 AI Diffusion Framework)
 - Reading an organization's current compute posture as a
   concentration-risk disclosure — supplier, region, silicon,
   model-vendor, and the single-point-of-failure that each one
   hides
 
 **Readings:**
-- US Bureau of Industry and Security — AI diffusion / AI compute
-  export-control rules (consolidated Federal Register text)
-  <!-- needs-research: pin to the specific final-rule citation at
-  time of use; this is the most volatile input in the module -->
+- US Bureau of Industry and Security — advanced-computing
+  export-control rules (October 2022 IFR, October 2023 update,
+  and the November 2026 interim final rule *Addressing Remote
+  Access to Advanced Semiconductors*, 91 FR, 19 Nov 2026, which
+  formally rescinded the January 2025 AI Diffusion Framework,
+  90 FR 3624)
 - Chris Miller — *Chip War: The Fight for the World's Most
   Critical Technology*
-- CSIS Wadhwani AI Center — published reports on compute
-  governance and the chip supply chain
-  <!-- needs-research: refresh the current report list from CSIS
-  and from CNAS / Georgetown CSET -->
+- CSIS Wadhwani AI Center — recent reports include *The
+  Strategic Policy Response to Explosive AI Growth* (Feb 2026),
+  *Toward a Federal Framework: Lessons from State and
+  International Frontier AI Regulation* (Aug 2026), and *The
+  State of AI Global Governance* (Sept 2026); read alongside
+  the CNAS and Georgetown CSET series on export controls and
+  compute governance
 - Primary-source hyperscaler regional-infrastructure pages
   (AWS Global Infrastructure, Azure global infrastructure, Google
   Cloud locations)
@@ -596,9 +605,11 @@ the CTO on what the map actually shows. See
   claims — and the evidence each claim actually requires
 - GDPR Chapter V and the Schrems-era transfer regime — SCCs,
   BCRs, adequacy, supplementary measures, and the live state
-  of the EU-US Data Privacy Framework
-  <!-- needs-research: confirm current DPF status and any pending
-  CJEU challenge -->
+  of the EU-US Data Privacy Framework (as of late 2026 the DPF
+  remains in force; the Latombe annulment action was dismissed
+  by the General Court on 3 Sept 2025 and is on appeal before
+  the CJEU as Case C-703/25 P, with noyb having announced a
+  further "Schrems III"-style challenge in mid-2026)
 - PIPL, India DPDP, Brazil LGPD, South Korea PIPA, Japan APPI,
   and the residency / cross-border pattern each one actually
   produces
@@ -611,15 +622,17 @@ the CTO on what the map actually shows. See
 **Readings:**
 - EU Regulation 2016/679 (GDPR) Chapter V (consolidated OJ text)
 - European Data Protection Board — Recommendations 01/2020 on
-  supplementary measures and subsequent guidance
-  <!-- needs-research: pin to the current EDPB publication list -->
+  supplementary measures and subsequent guidance (notably the
+  final Guidelines 02/2024 on Article 48 GDPR, adopted 4 June
+  2025, and Guidelines 01/2025 on Pseudonymisation)
 - CJEU *Schrems II* judgment (Case C-311/18) — read the
   operative paragraphs on supplementary-measure obligations
 - CAC — *Interim Measures for the Management of Generative
-  Artificial Intelligence Services* (2023) and the PIPL
-  cross-border transfer standard-contract measures
-  <!-- needs-research: cite current CAC Generative AI measures
-  text and most recent amendments -->
+  Artificial Intelligence Services* (adopted 13 July 2023,
+  effective 15 Aug 2023), the PIPL cross-border transfer
+  standard-contract measures, and the *Provisions on Promoting
+  and Regulating Cross-Border Data Flows* (2024) that
+  supplement them
 - NIST AI 600-1 — *Generative AI Profile*, with emphasis on data
   and IP risk categories
 
@@ -646,33 +659,36 @@ jurisdiction-by-jurisdiction defensibility. See
 - The EU AI Act as the globally reaching template — scope,
   extraterritoriality, role mapping, application-date table
 - The US patchwork — NIST AI RMF, federal executive orders,
-  sector-regulator enforcement, state AI laws (Colorado, New
-  York, Texas, Utah, California), New York Local Law 144 as a
-  precedent for employment screening
-  <!-- needs-research: refresh the state-AI-law inventory at time
-  of use; this changes on roughly a quarterly cadence -->
+  sector-regulator enforcement, state AI laws (Colorado SB
+  24-205 as repealed and reenacted by SB 26-189, effective
+  Jan 2027; California SB 53, AB 2013, and the CCPA automated-
+  decision-making regulations, with staged effective dates in
+  Jan 2026 and Jan 2027; Texas Responsible AI Governance Act,
+  effective Jan 2026; Utah SB 149 AI Policy Act; New York RAISE
+  Act), New York City Local Law 144 as a precedent for employment
+  screening
 - UK, Canada, Australia, Singapore, Japan, South Korea — the
   pro-innovation / sector-led axis and where it produces a
   different compliance artifact than the EU rules-led axis
 - China and jurisdictions with structurally different regimes
   — PIPL, generative-AI measures, deep-synthesis rules, CII
   designation, filing and security-assessment obligations
-- ISO/IEC 42001, 23894, 5338, 42005, 5259 as the common
-  vocabulary that makes the multi-regime map tractable
-  <!-- needs-research: verify current publication status of each
-  ISO AI-series standard -->
+- ISO/IEC 42001 (published 2023), 23894 (2023), 5338 (2023),
+  42005 (2025), and the ISO/IEC 5259 data-quality series as the
+  common vocabulary that makes the multi-regime map tractable
 
 **Readings:**
-- Regulation (EU) 2024/1689 (EU AI Act) — Articles 1-6, 50-55,
-  85-99 (prohibited, GPAI, transparency, enforcement, fines)
-  <!-- needs-research: lock the citation to the final OJ text -->
+- Regulation (EU) 2024/1689 (EU AI Act), OJ L, 2024/1689,
+  12.7.2024 (ELI http://data.europa.eu/eli/reg/2024/1689/oj) —
+  Articles 1-6, 50-55, 85-99 (prohibited, GPAI, transparency,
+  enforcement, fines)
 - NIST AI 100-1 — *AI Risk Management Framework (AI RMF 1.0)*
   core document
 - OECD AI Policy Observatory — ongoing jurisdictional updates
-- Published cross-jurisdictional AI-law trackers (academic and
-  reputable law-firm / policy-think-tank trackers)
-  <!-- needs-research: identify two or three continuously updated
-  trackers and cite directly rather than via press summaries -->
+- Continuously updated cross-jurisdictional AI-law trackers —
+  the IAPP Global AI Law and Policy Tracker, the White & Case
+  AI Watch: Global Regulatory Tracker, and the OECD AI Policy
+  Observatory national-strategy database
 
 **Exercise:** 1-page strategy memo recommending a specific
 regional-compliance posture — e.g., "Operate the EU and UK
@@ -696,10 +712,16 @@ named artifact + owner + review cadence.
 - Power, grid, and water as the first-order constraints on
   training-cluster site selection — PPAs, interconnection
   queues, transformer lead times, water permits, community
-  consent
-  <!-- needs-research: cite current IEA / EPRI / LBNL data on
-  data-center electricity demand, and the regional-grid stress
-  reports from ERCOT, PJM, Ireland CRU, Virginia SCC, etc. -->
+  consent (IEA tracked a ~17 % rise in global data-centre
+  electricity use in 2025; LBNL's 2024 U.S. report projects
+  6.7–12 % of U.S. electricity consumed by data centres by
+  2028; regional reference points as of late 2026 include an
+  ERCOT large-load interconnection queue exceeding 230 GW,
+  PJM's forecast ~15 GW capacity shortfall by 2030, Ireland
+  CRU's December 2025 Large Energy User policy requiring
+  matching on-site generation for new data centres, and
+  Virginia SCC's SB 1239 proceedings on data-centre cost
+  allocation)
 - The global siting map — US, EMEA, APAC, emerging clusters —
   with the 2026-era constraints that each one is actually under
 - Carbon, embodied emissions, and the audit frontier beyond
@@ -715,20 +737,22 @@ named artifact + owner + review cadence.
   registries, inference caches
 
 **Readings:**
-- International Energy Agency — most recent *Electricity* / data-
-  center demand report
-  <!-- needs-research: pin to the most recent IEA publication at
-  time of use (the "Electricity 2024" and successor reports
-  update annually) -->
+- International Energy Agency — *Electricity 2025* and the
+  *Electricity Mid-Year Update 2025*, read together with the
+  *Key Questions on Energy and AI* (2026) companion volume on
+  data-centre demand
 - Lawrence Berkeley National Laboratory — U.S. data-center energy
   usage reports (2024 and later)
 - Uptime Institute — Global Data Center Survey (current year)
 - Google *Carbon-Free Energy* and 24/7 CFE methodology primary
   documents, as an example of audit-grade carbon claims
 - Published post-mortems from significant multi-region cloud
-  outages (AWS, Azure, GCP) as applied reliability case material
-  <!-- needs-research: refresh the list of significant published
-  post-mortems within the last 24 months -->
+  outages (recent reference cases: the AWS us-east-1 DNS-race
+  incident of October 2025, the Azure Front Door global outage
+  of 29 October 2025, the Azure Traffic Manager / storage
+  incident of 13 November 2024 across ~34 regions, and the GCP
+  Spanner-origin API outage of 12 June 2025) as applied
+  reliability case material
 
 **Case Study:** Your organization is planning a 500-MW training
 campus. The business requires it operational within 36 months.
@@ -761,14 +785,17 @@ pages) covering:
   actually buys (compute, residency, local model, local
   language, local workforce, technology transfer) and how it
   differs from a commercial contract
-- National AI compute and model programs (US NAIRR, EuroHPC and
-  AI Factories, UK AI Research Resource, France Jean Zay, Japan
-  ABCI, UAE / Saudi programs, India AI Mission, China provincial
-  alliances and "East Data West Compute") as subsidized access
-  under conditions
-  <!-- needs-research: refresh the current list of major
-  sovereign AI compute programs, their stated capacity, and
-  their access-eligibility rules -->
+- National AI compute and model programs (US NAIRR, now being
+  operationalised through the NSF NAIRR Operations Center;
+  EuroHPC's nineteen AI Factories across sixteen member states
+  and the AI Gigafactories tender for up to seven sites with
+  roughly €10 bn public plus €20 bn private; the UK AI Research
+  Resource targeting an expansion to ~420 AI exaflops by 2030;
+  France Jean Zay; Japan ABCI; UAE / Saudi programs including
+  Stargate UAE, HUMAIN, and the Microsoft-G42 partnership;
+  India AI Mission's ₹10 372 crore budget with a 100 000-GPU
+  near-term target; China provincial alliances and "East Data
+  West Compute") as subsidised access under conditions
 - Partnership patterns with governments — framework-agreement
   tenders, sovereign-cloud joint ventures, direct bilateral
   deals, export-control sign-off as a de facto third party
@@ -780,24 +807,31 @@ pages) covering:
   variance as a governance artifact
 - The Alibaba Cloud and Tencent Cloud regional-compliance
   playbook (where multinational-vendor normal operations
-  collide with CII designation and MLPS 2.0) as a case study
-  <!-- needs-research: verify current CII designation scope and
-  any recent enforcement examples -->
+  collide with CII designation and MLPS 2.0, now sharpened by
+  the Cybersecurity Law amendments adopted 28 Oct 2025 and
+  effective 1 Jan 2026 — including Article 77's broadened
+  extraterritorial liability — and the CAC incident-reporting
+  regime in force since 1 Nov 2025) as a case study
 
 **Readings:**
 - EuroHPC Joint Undertaking — public program documents on JUPITER,
-  LUMI, Leonardo, MareNostrum 5, and the AI Factories / AI
-  Gigafactories initiative
-  <!-- needs-research: confirm current AI Factory and Gigafactory
-  site selections and funding scale -->
+  LUMI, Leonardo, MareNostrum 5, the nineteen AI Factories
+  selected across sixteen member states in the Dec 2024, Mar
+  2025, and Oct 2025 waves, and the AI Gigafactories tender
+  EUROHPC-2026-CEI-AIGF-01 opened 30 July 2026 for up to seven
+  sites (bids due 12 Nov 2026, ~€10 bn public plus ≥€20 bn
+  private)
 - UK AI Safety Institute and UK AI Research Resource — published
   program materials
 - US NSF — NAIRR pilot documents
-- Published sovereign-AI deal structures (publicly disclosed
-  Microsoft-G42, AWS-NAIRR-equivalent arrangements, Oracle gov
-  cloud regions)
-  <!-- needs-research: refresh the list of major publicly
-  disclosed sovereign-AI partnerships and deal structures -->
+- Published sovereign-AI deal structures — Microsoft's $1.5 bn
+  equity investment in G42 (April 2024) and the broader $15.2 bn
+  UAE commitment announced November 2025; the Abu Dhabi–
+  Microsoft–Core42 sovereign-cloud partnership (2025); Stargate
+  UAE as the first "OpenAI for Countries" bilateral; Thales-
+  Google Cloud's sovereign-cloud offering in Germany (May 2026)
+  and S3NS PREMI3NS in France; and Oracle government-cloud
+  regions
 - OECD AI Policy Observatory — national AI strategies database
 
 **Case Study:** Your organization — a US-headquartered AI platform
@@ -852,15 +886,16 @@ covering:
   global-infrastructure contingency, as in MOD-402 and MOD-404)
 - Barbara Minto — *The Pyramid Principle* (reinforced from
   MOD-402 for board-facing communication)
-- NIST SP 800-34 (Contingency Planning) applied to AI workloads
-  <!-- needs-research: confirm current revision of SP 800-34 and
-  any AI-specific contingency guidance from NIST -->
+- NIST SP 800-34 Revision 1 (*Contingency Planning Guide for
+  Federal Information Systems*, May 2010, still the current
+  revision) applied to AI workloads, read alongside NIST AI
+  100-1 and AI 600-1 where AI-specific contingency is required
 - Published global-infrastructure board disclosures from AI-heavy
-  public companies (10-K risk factors on compute concentration,
-  geopolitical exposure, data-residency litigation)
-  <!-- needs-research: assemble a short list of current 10-K and
-  equivalent disclosures that treat AI infrastructure as a
-  material risk factor -->
+  public companies — notably Microsoft's FY2025 10-K on
+  cloud-and-AI capex and OpenAI dependency, Meta's expanding
+  AI-and-Reality-Labs cost risk factor, and the Cloud Security
+  Alliance's 2026 synthesis *AI Compute Concentration and
+  Systemic Risk*
 - AI Incident Database and Partnership on AI — infrastructure-
   adjacent incident patterns
 
@@ -903,9 +938,11 @@ with a peer using the "so what?" test at every slide.
 - Public commitments on carbon-free energy, water replenishment,
   and operational transparency are themselves an audit artifact
   that enterprise buyers are asked to consume and translate
-  <!-- needs-research: confirm current Google Cloud regional
-  footprint, sovereign-cloud offerings, and most recent
-  environmental report -->
+  (the 2026 Google Environmental Report puts 2025 carbon-free
+  energy at 66 % on a global portfolio basis; sovereign-cloud
+  offerings now include Google Cloud Dedicated, the Thales–
+  Google Cloud Germany partnership announced May 2026, and
+  S3NS PREMI3NS in France)
 - Serves as a *reference architecture* that senior architects at
   deployer organizations are expected to read as a design
   document, not just a supplier catalog
@@ -953,12 +990,15 @@ a dual-cloud posture with sovereignty-grade segregation.
   mainland China, operating AI workloads that would, by default,
   run on a global hyperscaler
 - Chinese regulatory regime — PIPL, Data Security Law,
-  Cybersecurity Law, CAC Generative AI Interim Measures,
-  deep-synthesis rules, algorithmic recommendation filing, CII
-  designation for the sector — collides with that default
-  <!-- needs-research: verify current filing / security-
-  assessment regime applicable to foreign and domestic
-  generative-AI service providers in China -->
+  Cybersecurity Law (as amended October 2025, effective 1 Jan
+  2026), CAC Generative AI Interim Measures, deep-synthesis
+  rules, algorithmic recommendation filing, CII designation for
+  the sector, plus the generative-AI security-assessment regime
+  for services with "public-opinion attributes or social-
+  mobilisation capabilities" and the TC260-003 self-assessment
+  specification (a foreign provider typically also requires a
+  Chinese-entity partner holding the relevant licences) —
+  collides with that default
 - Local sovereign-cloud alternatives (Alibaba Cloud, Tencent
   Cloud, Huawei Cloud) are the de facto in-China deployment
   path for regulated workloads
@@ -1015,10 +1055,14 @@ and the Chief Trust Officer.
 - Financial-sector regulators (PRA/FCA in the UK, EBA/ECB in the
   EU, Fed/OCC/FDIC/CFPB in the US, HKMA, MAS, CMA KSA, DFSA /
   FSRA in the UAE) each have their own AI / model-risk
-  expectations layered on top of general AI law
-  <!-- needs-research: cite current PRA SS1/23 model-risk
-  supervisory statement, OCC/Fed/FDIC SR 11-7 and any AI-specific
-  updates, HKMA GenAI principles, MAS FEAT and AI guidelines -->
+  expectations layered on top of general AI law — notably PRA
+  SS1/23 *Model risk management principles for banks* (published
+  May 2023, effective 17 May 2024), the Fed/OCC/FDIC SR 11-7
+  model-risk guidance still foundational for US banks, the HKMA
+  Generative AI customer-protection circular of 19 August 2024,
+  and the MAS FEAT Principles (2018) now extended by the IMDA
+  and AI Verify Foundation *Model AI Governance Framework for
+  Generative AI* (30 May 2024)
 - Workloads span credit decisioning (high-risk under EU AI Act),
   customer service (lower-risk but transparency-obligated),
   financial-crime screening (sector-overlay-heavy), and
@@ -1185,20 +1229,20 @@ sovereign exposure, and the same contingency vocabulary.
 ### Required Reading
 
 1. **Primary frameworks, standards, and law**
-   - EU Regulation 2024/1689 (AI Act) — Articles 1-6, 50-55,
-     85-99 and the application-date table
-     <!-- needs-research: lock the citation to the published
-     Official Journal reference -->
+   - EU Regulation 2024/1689 (AI Act), OJ L, 2024/1689,
+     12.7.2024 (ELI http://data.europa.eu/eli/reg/2024/1689/oj)
+     — Articles 1-6, 50-55, 85-99 and the application-date table
    - EU Regulation 2016/679 (GDPR) Chapter V and the EDPB
      Recommendations 01/2020 on supplementary measures
    - CJEU *Schrems II* judgment (Case C-311/18)
    - NIST AI 100-1 — *AI Risk Management Framework (AI RMF 1.0)*
    - NIST AI 600-1 — *Generative AI Profile*
-   - US BIS — AI diffusion / AI compute export-control rules
-     (consolidated Federal Register text)
-     <!-- needs-research: pin to the specific final-rule citation
-     at time of use; the AI-chip rule set updates several times
-     per year -->
+   - US BIS — advanced-computing export-control rules, currently
+     the October 2022 IFR and its October 2023 update plus the
+     November 2026 interim final rule *Addressing Remote Access
+     to Advanced Semiconductors* (91 FR, 19 Nov 2026), which
+     formally rescinded the January 2025 AI Diffusion Framework
+     (90 FR 3624)
    - CAC — *Interim Measures for the Management of Generative
      Artificial Intelligence Services* (2023) and the PIPL
      cross-border transfer standard-contract measures
