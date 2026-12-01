@@ -907,12 +907,12 @@ covering:
 - The organization's own standing retention-economics data,
   as the benchmark against which target retention economics
   will be read
-- Primary-source FTC non-compete rulemaking record and the
-  state-by-state non-compete landscape (California, Minnesota,
-  Oklahoma, North Dakota, and the evolving list)
-  <!-- needs-research: refresh non-compete enforceability at
-  time of use; this is an active regulatory and litigation
-  frontier -->
+- The FTC non-compete rulemaking record (the 2024 rule vacated
+  in *Ryan v. FTC* and the Federal Register removal of 16 CFR
+  Part 910 in February 2026) and the state-by-state non-compete
+  landscape (California, Minnesota, Oklahoma, North Dakota, and
+  the evolving list), read as an active regulatory and
+  litigation frontier
 
 **Exercise:** For a hypothetical acquisition of an AI-native
 startup, produce a one-page retention-economics memo covering:
@@ -964,35 +964,34 @@ talent diligence playbook (12-15 pages) covering:
   representative obligations, including role succession on
   change of control), 50-55 (GPAI provider obligations and
   transparency), 85-99 (enforcement and fines) — read as a
-  diligence checklist for role-carry-over
-  <!-- needs-research: confirm current application-date table
-  and any delegated / implementing acts affecting Article 25
-  role allocation at time of use -->
+  diligence checklist for role-carry-over, alongside the Digital
+  Omnibus on AI (Regulation (EU) 2026/1744) staged application
+  timetable
 - NIST AI 100-1 — *AI Risk Management Framework (AI RMF 1.0)*
   as the common vocabulary the diligence report uses for
   governance, map, measure, manage
-- US state AI law primary sources — Colorado AI Act, California
-  ADMT regulations, NYC Local Law 144, Illinois BIPA, and the
-  state employment / insurance / lending AI laws with private
-  rights of action
-  <!-- needs-research: refresh US state AI law effective dates
-  and private-right-of-action scope at time of use -->
+- US state AI law primary sources — the Colorado AI Act (as
+  amended in 2026, with implementation delayed to January 1,
+  2027), the California CPPA ADMT regulations (compliance
+  required January 1, 2027), NYC Local Law 144, Illinois BIPA,
+  and the state employment / insurance / lending AI laws, read
+  with attention to each statute's effective date and private-
+  right-of-action scope
 - Financial-sector third-party-risk regimes — OCC Third-Party
-  Risk Management, EBA Outsourcing Guidelines, EU DORA, UK PRA
-  SS2/21, HKMA and MAS technology-risk guidance — as they
-  apply to AI assets acquired into a regulated financial-
-  services entity (reinforced from MOD-407)
-  <!-- needs-research: refresh current revisions and effective
-  dates at time of use -->
-- Primary-source FTC algorithmic-disgorgement orders (Everalbum,
-  Rite Aid, WW/Kurbo and successors) and their consent-decree
-  obligations as the pattern the acquirer may inherit
-  <!-- needs-research: refresh the FTC algorithmic-disgorgement
-  catalog at time of use -->
-- Primary-source training-data litigation filings and rulings,
-  read specifically for what-the-acquirer-inherits
-  <!-- needs-research: refresh pending and decided AI
-  training-data litigation at time of use -->
+  Risk Management, EBA Outsourcing Guidelines, EU DORA (fully
+  applicable from 17 January 2025), UK PRA SS2/21, HKMA and
+  MAS technology-risk guidance — as they apply to AI assets
+  acquired into a regulated financial-services entity
+  (reinforced from MOD-407)
+- Primary-source FTC algorithmic-disgorgement orders (Everalbum
+  (2021), WW/Kurbo (2022), Rite Aid (2023) and successors) and
+  their consent-decree obligations as the pattern the acquirer
+  may inherit
+- Primary-source training-data litigation filings and rulings
+  (e.g., *NYT v. OpenAI*, *Getty Images v. Stability AI*,
+  *Andersen v. Stability AI*, the GitHub Copilot class action,
+  and the music-label suits), read specifically for what-the-
+  acquirer-inherits
 
 **Case Study:** Your organization is evaluating the acquisition
 of a healthcare-adjacent AI company whose products are deployed
@@ -1048,23 +1047,18 @@ requests to the target before close.
 **Readings:**
 - American Bar Association — *Model Stock Purchase Agreement
   with Commentary* and the equivalent *Model Asset Purchase
-  Agreement* as the baseline template vocabulary
-  <!-- needs-research: confirm current edition and any
-  AI-specific supplements at time of use -->
-- Published R&W insurance market reports on AI-asset coverage,
-  standard exclusions, and premium trends
-  <!-- needs-research: refresh current R&W insurance market
-  posture on AI-asset coverage at time of use -->
+  Agreement* as the baseline template vocabulary (consulted in
+  whichever edition is current at time of use)
+- Published broker and carrier R&W insurance market reports on
+  AI-asset coverage — the evolving posture on AI-specific IP,
+  data-provenance, and model-performance exclusions
 - Primary-source HSR, EC merger control, CMA merger control,
-  and CFIUS guidance on AI-sensitive transactions
-  <!-- needs-research: refresh current AI-sensitive foreign-
-  investment-review regimes and any AI-specific merger-
-  notification thresholds at time of use -->
+  and CFIUS guidance on AI-sensitive transactions, read against
+  the growing list of AI-focused mandatory-filing triggers and
+  outbound-investment controls
 - Published AI-M&A deal tear-downs from major law firms (the
   "what moved in the merger agreement" summaries typically
   published quarterly) — read for AI-specific clause evolution
-  <!-- needs-research: assemble a current short list of AI-M&A
-  deal tear-downs at time of use -->
 - Barbara Minto — *The Pyramid Principle* (reinforced from
   MOD-402 and MOD-407) for the deal-memo and investment-
   committee-paper structure
@@ -1129,22 +1123,17 @@ structured version that also covers stakeholder sequencing.
   integration-value-capture
 - Primary-source 10-K and 10-Q disclosures on integration
   progress and purchase-accounting adjustments for recent
-  AI-sector acquisitions
-  <!-- needs-research: refresh integration-disclosure examples
-  at time of use -->
+  AI-sector acquisitions, selected from the issuer set current
+  at time of use
 - Published TSA templates and practitioner guides for
-  technology carve-outs, read specifically for the AI-era
-  additions on inference services, evaluation infrastructure,
-  and MLOps tooling
-  <!-- needs-research: refresh the AI-era TSA norms at time
-  of use -->
+  technology carve-outs, read specifically for the emerging
+  AI-era additions on inference services, evaluation
+  infrastructure, and MLOps tooling
 - Primary-source regulator guidance on change-of-control
   notification and succession (data-protection authorities,
-  sectoral regulators, EU AI Act market-surveillance
-  authorities as they come online)
-  <!-- needs-research: refresh EU AI Act market-surveillance
-  authority designations and change-of-control notification
-  expectations at time of use -->
+  sectoral regulators, and the EU AI Act national market-
+  surveillance authorities as Member States complete their
+  Article 70 designations)
 
 **Scenario:** On a Thursday afternoon, the acquirer's
 transaction committee has approved a definitive agreement to
@@ -1539,41 +1528,37 @@ separation vocabulary, and the same named owners.
      (provider / deployer / distributor / importer / authorised
      representative obligations, including role succession on
      change of control), 50-55 (GPAI provider obligations and
-     transparency), 85-99 (enforcement and fines)
-     <!-- needs-research: confirm current application-date table
-     and any delegated / implementing acts affecting Article 25
-     role allocation at time of use -->
+     transparency), 85-99 (enforcement and fines), read
+     alongside the Digital Omnibus on AI (Regulation (EU)
+     2026/1744) staged application timetable
    - NIST AI 100-1 — *AI Risk Management Framework (AI RMF 1.0)*
    - NIST AI 600-1 — *Generative AI Profile*, with emphasis on
      third-party / supply-chain risk categories applied in
      diligence
-   - ISO/IEC 42001 (AI management system) — data, model,
-     and supplier-relationship clauses
-     <!-- needs-research: confirm specific clause citations and
-     any published implementation guides at time of use -->
+   - ISO/IEC 42001 (AI management system, published December
+     2023) — data, model, and third-party / supplier-
+     relationship controls (Annex A.10)
    - NIST SP 800-161 (Cybersecurity Supply Chain Risk
      Management) applied to AI vendor and acquisition
      dependencies
    - US state AI laws with change-of-control implications —
-     Colorado AI Act, California ADMT regulations, NYC Local
-     Law 144, Illinois BIPA, and the growing state employment /
-     insurance / lending AI laws
-     <!-- needs-research: refresh US state AI law effective
-     dates and private-right-of-action scope at time of use -->
+     the Colorado AI Act (as amended in 2026, with
+     implementation delayed to January 1, 2027), California
+     CPPA ADMT regulations (compliance required January 1,
+     2027), NYC Local Law 144, Illinois BIPA, and the growing
+     state employment / insurance / lending AI laws
    - Financial-sector third-party-risk regimes — OCC Third-
      Party Risk Management, EBA Outsourcing Guidelines, EU
-     DORA, UK PRA SS2/21, HKMA and MAS technology-risk
-     guidance — as they apply to AI assets acquired into a
-     regulated financial-services entity
-     <!-- needs-research: confirm current revisions and
-     effective dates at time of use -->
+     DORA (fully applicable from 17 January 2025), UK PRA
+     SS2/21, HKMA and MAS technology-risk guidance — as they
+     apply to AI assets acquired into a regulated financial-
+     services entity
    - HSR, EC merger control, CMA merger control, CFIUS, and
      equivalent foreign-investment-review regimes in Japan,
      Korea, and Germany — as they apply to AI-sensitive
-     transactions
-     <!-- needs-research: refresh AI-sensitive foreign-
-     investment-review regimes and any AI-specific merger-
-     notification thresholds at time of use -->
+     transactions, including the growing set of AI-focused
+     mandatory-filing triggers and outbound-investment
+     controls
 
 2. **Books and long-form references**
    - Robert Bruner — *Applied Mergers and Acquisitions*
@@ -1599,26 +1584,19 @@ separation vocabulary, and the same named owners.
      Oracle-OpenAI; NVIDIA investments in frontier labs;
      sovereign-vendor alliances) read as proto-M&A reference
      patterns
-     <!-- needs-research: refresh the current list of major
-     publicly disclosed AI alliances and their regulator
-     characterizations at time of use -->
    - Published competition-authority reports on AI-industry
-     partnerships and investments (FTC 6(b), DOJ, UK CMA,
-     European Commission, BKartA)
-     <!-- needs-research: assemble a current short list at time
-     of use -->
+     partnerships and investments — notably the FTC's January
+     2025 Section 6(b) staff report on CSP-AI partnerships —
+     and parallel work by DOJ, UK CMA, European Commission,
+     and BKartA
    - Primary-source FTC algorithmic-disgorgement orders
-     (Everalbum, Rite Aid, WW/Kurbo and successors) and their
-     consent-decree obligations as the pattern the acquirer may
-     inherit
-     <!-- needs-research: refresh the FTC algorithmic-
-     disgorgement catalog at time of use -->
+     (Everalbum (2021), WW/Kurbo (2022), Rite Aid (2023) and
+     successors) and their consent-decree obligations as the
+     pattern the acquirer may inherit
    - Primary-source AI training-data litigation filings and
-     dispositive rulings (NYT v. OpenAI, Getty v. Stability,
-     Andersen v. Stability, GitHub Copilot class actions,
-     music-label suits)
-     <!-- needs-research: refresh pending and decided AI
-     training-data litigation at time of use -->
+     dispositive rulings (e.g., *NYT v. OpenAI*, *Getty Images
+     v. Stability AI*, *Andersen v. Stability AI*, the GitHub
+     Copilot class action, and the music-label suits)
    - Primary-source AI-vendor trust centers, sub-processor
      lists, model cards, system cards, and usage policies for
      counterparties in the organization's prospective target
@@ -1628,18 +1606,14 @@ separation vocabulary, and the same named owners.
 
 - American Bar Association — *Model Stock Purchase Agreement
   with Commentary* and the *Model Asset Purchase Agreement*
-  with Commentary
-  <!-- needs-research: confirm current edition and any
-  AI-specific supplements at time of use -->
-- Published R&W insurance market reports on AI-asset coverage,
-  standard exclusions, and premium trends
-  <!-- needs-research: refresh current R&W insurance market
-  posture on AI-asset coverage at time of use -->
+  with Commentary (consulted in whichever edition is current
+  at time of use)
+- Published broker and carrier R&W insurance market reports on
+  AI-asset coverage — the evolving posture on AI-specific IP,
+  data-provenance, and model-performance exclusions
 - Published AI-M&A deal tear-downs from major law firms —
   the "what moved in the merger agreement" summaries typically
   published quarterly
-  <!-- needs-research: assemble a current short list of AI-M&A
-  deal tear-downs at time of use -->
 - Model-weight license primary sources — Llama Community
   License, Qwen License, Mistral AI License, DeepSeek License,
   Apache-2.0 model-weight releases, BSL variants, OpenRAIL
