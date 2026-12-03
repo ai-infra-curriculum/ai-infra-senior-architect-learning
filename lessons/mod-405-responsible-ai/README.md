@@ -69,23 +69,22 @@ By the end of this module, you will be able to:
 
 1. **The ethics landscape and its limits**
    - The dominant principles sets — OECD AI Principles, UNESCO
-     Recommendation on the Ethics of AI, Asilomar AI Principles,
-     Montreal Declaration for Responsible AI, IEEE *Ethically
-     Aligned Design*, G7 Hiroshima AI Process Code of Conduct, UN
-     AI Advisory Body outputs
-     <!-- needs-research: cite the current UNESCO Recommendation
-     (2021) and refresh the UN AI Advisory Body final report
-     reference at time of use -->
+     *Recommendation on the Ethics of Artificial Intelligence*
+     (adopted November 2021 by all 193 Member States), Asilomar
+     AI Principles, Montreal Declaration for Responsible AI, IEEE
+     *Ethically Aligned Design*, G7 Hiroshima AI Process Code of
+     Conduct, UN High-Level Advisory Body on AI final report
+     *Governing AI for Humanity* (19 September 2024)
    - Convergent themes (human-centricity, fairness, transparency,
      accountability, safety, privacy, environmental and societal
      well-being) and the honest admission that principles converge
      but operationalization does not
    - Why a principles-only program fails: Mittelstadt's critique
-     of principle-to-practice gaps, Hagendorff's survey of ethics
-     guideline redundancy
-     <!-- needs-research: cite Mittelstadt, "Principles alone
-     cannot guarantee ethical AI" (Nature Machine Intelligence,
-     2019) and Hagendorff's guideline survey -->
+     of principle-to-practice gaps ("Principles alone cannot
+     guarantee ethical AI," *Nature Machine Intelligence* 1,
+     501–507, 2019) and Hagendorff's survey of 22 ethics
+     guidelines ("The Ethics of AI Ethics: An Evaluation of
+     Guidelines," *Minds and Machines* 30, 99–120, 2020)
 
 2. **Human rights as the load-bearing baseline**
    - The Universal Declaration of Human Rights (UDHR) and the
@@ -96,21 +95,29 @@ By the end of this module, you will be able to:
      enterprise responsibility, not just the state's
    - Human Rights Impact Assessment (HRIA) adapted for AI
      deployment, and its relationship to the EU AI Act's
-     Fundamental Rights Impact Assessment (FRIA)
-     <!-- needs-research: confirm current EU AI Act FRIA
-     obligations (which deployers, which systems, what
-     content) against the consolidated text -->
+     Fundamental Rights Impact Assessment (Article 27 of
+     Regulation (EU) 2024/1689), which requires public-sector
+     deployers, private providers of public services, and
+     deployers of Annex III credit-scoring and life/health
+     insurance risk-assessment systems to document use context,
+     affected persons, risk of harm, oversight measures, and
+     complaint mechanisms before first use
 
 3. **Red lines and the right to not build**
    - Categorically excluded uses — biometric mass surveillance,
      social scoring, manipulative affective inference, predictive
      policing of identifiable individuals, autonomous use of force
      without meaningful human control
-   - The EU AI Act Article 5 prohibitions as one anchor, the
-     organization's own red lines as the broader commitment
-     <!-- needs-research: confirm the final list of prohibited
-     practices under Article 5 and any delegated acts narrowing
-     exceptions -->
+   - The EU AI Act Article 5 prohibitions (subliminal/manipulative
+     techniques, exploitation of vulnerabilities, social scoring,
+     predictive policing based solely on profiling, untargeted
+     facial-image scraping, emotion inference in workplace and
+     education, biometric categorisation inferring protected
+     attributes, and real-time remote biometric identification in
+     public spaces for law enforcement — with narrow exceptions
+     clarified in the Commission's February 2025 *Guidelines on
+     Prohibited AI Practices*) as one anchor, the organization's
+     own red lines as the broader commitment
    - The "right to not build" as a senior-architect decision
      right — when to decline a profitable contract, a profitable
      feature, or a profitable research direction
@@ -130,10 +137,10 @@ By the end of this module, you will be able to:
 5. **Fairness is not one thing**
    - Group fairness families (demographic parity, equalized odds,
      calibration) and the impossibility results that force a
-     choice
-     <!-- needs-research: cite Kleinberg/Mullainathan/Raghavan
-     and Chouldechova on the inherent trade-offs between fairness
-     definitions -->
+     choice — Kleinberg, Mullainathan & Raghavan, "Inherent
+     Trade-Offs in the Fair Determination of Risk Scores" (ITCS
+     2017); Chouldechova, "Fair prediction with disparate impact"
+     (*Big Data* 5(2):153–163, 2017)
    - Individual fairness, counterfactual fairness, and the limits
      of each
    - Choosing a fairness criterion as a *moral* decision — it
@@ -165,22 +172,22 @@ By the end of this module, you will be able to:
      regulator sees
    - Public-facing transparency — Responsible AI reports, system
      registries, incident disclosures
-   - The AI Act Article 13 "sufficient transparency" obligation
-     and the realistic gap between what is disclosed and what is
-     understandable to the person actually affected
-     <!-- needs-research: cite the current Article 13 text and
-     any downstream guidance on transparency for high-risk
-     systems -->
+   - The AI Act Article 13 of Regulation (EU) 2024/1689 — the
+     "sufficient transparency" obligation on providers of
+     high-risk systems, requiring instructions for use covering
+     capabilities, performance, known limitations, and oversight
+     measures — and the realistic gap between what is disclosed
+     to deployers under Article 13 and what is understandable to
+     the person actually affected
 
 8. **Explainability as a product decision**
    - Intrinsically interpretable vs. post-hoc explained — when
      each is appropriate
    - The Rudin critique — why post-hoc explanations of black-box
-     models can mislead in high-stakes settings
-     <!-- needs-research: cite Rudin, "Stop Explaining Black Box
-     Machine Learning Models for High Stakes Decisions and Use
-     Interpretable Models Instead" (Nature Machine Intelligence,
-     2019) -->
+     models can mislead in high-stakes settings (Cynthia Rudin,
+     "Stop Explaining Black Box Machine Learning Models for High
+     Stakes Decisions and Use Interpretable Models Instead,"
+     *Nature Machine Intelligence* 1, 206–215, 2019)
    - Explanation for whom — the data scientist, the operator, the
      subject, the regulator, the auditor — these audiences need
      different artifacts
@@ -190,10 +197,9 @@ By the end of this module, you will be able to:
 9. **Human oversight that actually oversees**
    - Human-in-the-loop, human-on-the-loop, human-out-of-the-loop
      — and the automation bias that makes nominal oversight
-     ineffective
-     <!-- needs-research: cite Parasuraman & Riley or a current
-     human-factors review on automation bias in AI-assisted
-     decisions -->
+     ineffective (Parasuraman & Riley, "Humans and Automation:
+     Use, Misuse, Disuse, Abuse," *Human Factors* 39(2):230–253,
+     1997, as the foundational human-factors reference)
    - Meaningful human control (the IHL / autonomy-in-weapons
      literature) as a transferable standard for consequential
      civilian decisions
@@ -214,9 +220,11 @@ By the end of this module, you will be able to:
       operator workload, update cadence, and incident response
     - Mapping to existing software-safety and dependability
       frameworks (ISO 26262, IEC 61508, DO-178C) when AI appears
-      in regulated-safety contexts
-      <!-- needs-research: cite current guidance on applying
-      functional-safety standards to ML components -->
+      in regulated-safety contexts — noting that these standards
+      do not natively address ML components (IEC 61508 explicitly
+      cautions against AI techniques), so practitioners rely on
+      extensions such as UL 4600 for autonomous products and
+      ISO/IEC 42001 for AI management-system assurance
 
 11. **Generative and frontier-system safety**
     - Content safety — harmful content generation, CSAM safeguards,
@@ -230,11 +238,15 @@ By the end of this module, you will be able to:
     - Dual-use research norms and responsible disclosure for
       model capabilities
     - Pre-deployment evaluation regimes — the US AI Safety
-      Institute, UK AI Safety Institute, and international
-      network, plus the G7 Hiroshima Code of Conduct reporting
-      obligations
-      <!-- needs-research: refresh the state of the AI Safety
-      Institute network and current reporting expectations -->
+      Institute, UK AI Security Institute (renamed from UK AI
+      Safety Institute in February 2025), and the International
+      Network of AI Safety Institutes launched at the San
+      Francisco convening of 20–21 November 2024 (founding
+      members: Australia, Canada, EU, France, Japan, Kenya,
+      Republic of Korea, Singapore, UK, US), plus the G7
+      Hiroshima Code of Conduct reporting obligations
+      administered through the OECD HAIP Reporting Framework
+      launched 7 February 2025
 
 12. **Catastrophic-risk framing**
     - Severity × reversibility × breadth as the risk-tiering
@@ -267,10 +279,11 @@ By the end of this module, you will be able to:
       and the responsibility that attaches to each
     - Labor conditions in data labeling, RLHF annotation, and
       content moderation — wages, exposure to traumatic content,
-      psychological support, geographic concentration
-      <!-- needs-research: cite credible investigative reporting
-      and academic work on RLHF / content-moderation labor
-      conditions at time of use -->
+      psychological support, geographic concentration (see Billy
+      Perrigo's January 2023 *TIME* investigation of OpenAI's
+      Sama-contracted Kenyan annotators paid under $2/hour to
+      label toxic content, and Partnership on AI's *Responsible
+      Sourcing of Data Enrichment Services* guidance)
     - Creator consent, opt-out registers, and licensing regimes
       for training data
 
@@ -281,11 +294,16 @@ By the end of this module, you will be able to:
       difference between marketing-grade and audit-grade
       sustainability claims
     - Hardware supply chains and conflict-mineral exposure
-    - Reporting frameworks (GHG Protocol, SBTi, emerging ISO
-      14068) and how AI load is or is not represented in them
-      <!-- needs-research: confirm current status of AI-specific
-      environmental disclosure guidance (ISO, GHG Protocol,
-      regulator energy-disclosure rules for data centers) -->
+    - Reporting frameworks (GHG Protocol, SBTi, ISO 14068-1:2023
+      on carbon neutrality) and how AI load is or is not
+      represented in them — noting that no single AI-specific
+      environmental disclosure standard yet exists; ITU/ISO are
+      developing coordinated AI environmental metrics, the GHG
+      Protocol opened a Scope 2 revision consultation in 2025,
+      and jurisdiction-specific data-center reporting rules
+      (e.g., the US Federal Data Center Enhancement Act and
+      emerging EU data-centre energy disclosure requirements)
+      are the closest operational signals
 
 ### Operating Model, Trust, and Accountability
 
@@ -365,9 +383,10 @@ mod-405-responsible-ai/
 **Readings:**
 - OECD AI Principles (2019, updated 2024) — primary text
 - UNESCO *Recommendation on the Ethics of Artificial Intelligence*
-  (2021)
-  <!-- needs-research: confirm any 2025-2026 implementation
-  guidance or revision -->
+  (2021), with the Readiness Assessment Methodology (RAM) and
+  Ethical Impact Assessment as the implementation companion
+  tools; UNESCO's Global Forum on the Ethics of AI publishes
+  periodic progress reports on Member State implementation
 - UN Guiding Principles on Business and Human Rights (the Ruggie
   framework)
 - Brent Mittelstadt — "Principles alone cannot guarantee ethical
@@ -395,13 +414,15 @@ version.
   necessary but not sufficient, and what else evidence looks like
 - Participatory and community-based evaluation, external audit,
   and structured red-teaming for bias and misuse
-- Classic harm cases as teaching material (COMPAS recidivism
-  scoring, the Amazon hiring model, the Apple Card credit-limit
-  controversy, the Dutch *toeslagenaffaire* childcare-benefits
-  scandal)
-  <!-- needs-research: verify primary-source citations and
-  current status of each case — judgments, settlements, and any
-  post-mortem government reports -->
+- Classic harm cases as teaching material: COMPAS recidivism
+  scoring (ProPublica's May 2016 investigation by Angwin,
+  Larson, Mattu & Kirchner); the Amazon hiring model (Reuters,
+  October 2018, scrapped after disparate impact on résumés
+  containing "women"); the Apple Card credit-limit controversy
+  (New York Department of Financial Services 2021 investigation
+  into Goldman Sachs); the Dutch *toeslagenaffaire* (Autoriteit
+  Persoonsgegevens 2020 report, parliamentary inquiry, and the
+  Rutte III cabinet's resignation in January 2021)
 
 **Readings:**
 - Barocas, Hardt, Narayanan — *Fairness and Machine Learning:
@@ -460,10 +481,10 @@ defended trade-off, and monitoring plan.
   Interpretable Machine Learning" (2017)
 - Raja Parasuraman & Victor Riley — "Humans and Automation: Use,
   Misuse, Disuse, Abuse" (*Human Factors*, 1997)
-- EU AI Act — Article 13 (transparency) and Article 14 (human
-  oversight)
-  <!-- needs-research: confirm against the latest consolidated
-  text and any downstream guidance -->
+- EU AI Act — Regulation (EU) 2024/1689, Article 13
+  (transparency and provision of information to deployers) and
+  Article 14 (human oversight); both apply to high-risk systems
+  from 2 August 2026 (Annex III) and 2 August 2027 (Annex I)
 
 **Exercise:** 1-page strategy memo recommending a specific
 transparency / oversight investment — e.g., "Model cards and
@@ -493,10 +514,13 @@ claims.
   (CBRN, cyber, disinformation), agentic side-effects, dual-use
   disclosure
 - The emerging pre-deployment evaluation regime — US AISI, UK
-  AISI, and the international AI Safety Institute network; G7
-  Hiroshima AI Process Code of Conduct reporting obligations
-  <!-- needs-research: refresh AISI network membership and
-  reporting expectations against the latest public statements -->
+  AI Security Institute (renamed February 2025), and the
+  International Network of AI Safety Institutes (San Francisco
+  convening, 20–21 November 2024; founding members Australia,
+  Canada, EU, France, Japan, Kenya, Republic of Korea,
+  Singapore, UK, US); G7 Hiroshima AI Process Code of Conduct
+  reporting administered through the OECD HAIP Reporting
+  Framework (launched February 2025)
 - Severity × reversibility × breadth as the catastrophic-risk
   triage frame, and why the EU AI Act risk tiers alone do not
   find frontier-scale harms
@@ -511,13 +535,16 @@ claims.
 - NIST AI 600-1 — *Generative AI Profile*, with emphasis on the
   misuse and content-safety categories
 - G7 Hiroshima AI Process — Code of Conduct for Organizations
-  Developing Advanced AI Systems (2023) and Reporting Framework
-  <!-- needs-research: cite the most recent reporting-framework
-  publication and any 2025-2026 updates -->
-- UK AI Safety Institute — published evaluation reports on
-  frontier models
-  <!-- needs-research: refresh against the current AISI
-  publication list -->
+  Developing Advanced AI Systems (October 2023) and the OECD
+  Hiroshima AI Process (HAIP) Reporting Framework launched
+  7 February 2025, with the first round of 25 submissions
+  analysed in the OECD 2025 report *How Are AI Developers
+  Managing Risks?*
+- UK AI Security Institute (formerly UK AI Safety Institute) —
+  published evaluation reports on frontier models and its
+  December 2025 *Frontier AI Trends Report*, which synthesises
+  two years of pre- and post-deployment evaluations across
+  thirty-plus frontier systems
 - Weidinger et al. — "Taxonomy of Risks posed by Language Models"
   (FAccT 2022) and the follow-up socio-technical evaluation
   framework
@@ -574,10 +601,11 @@ for a specified GenAI or agentic deployment.
 - Daron Acemoglu & Simon Johnson — *Power and Progress* (on
   distribution of technological gains and losses)
 - Published responsible-AI transparency reports from major AI
-  developers and deployers
-  <!-- needs-research: assemble a current list of credible
-  transparency-report examples, including Microsoft, Google,
-  Meta, Anthropic, and relevant deployers -->
+  developers and deployers — e.g., Microsoft *Responsible AI
+  Transparency Report* (inaugural 2024, 2025 edition), Google
+  *Responsible AI Progress Report*, Anthropic *Responsible
+  Scaling Policy* and model system-card releases, Meta's
+  periodic AI and integrity transparency disclosures
 
 **Case Study:** The General Counsel wants a prohibition on all
 customer-facing GenAI until a responsible-AI assurance program
@@ -630,12 +658,16 @@ committee should be able to handle on day one.
 - Barbara Minto — *The Pyramid Principle* (reinforced from
   MOD-402 for board-facing communication)
 - Published AI-incident post-mortems and regulator enforcement
-  actions
-  <!-- needs-research: assemble a current reading list of 3-5
-  publicly documented responsible-AI incidents with regulator
-  or board-level fallout, e.g., Dutch childcare-benefits
-  scandal, UK A-level algorithm, Michigan MiDAS, Apple Card,
-  Facebook ad-targeting enforcement -->
+  actions — reading list to draw from: Dutch *toeslagenaffaire*
+  (Autoriteit Persoonsgegevens 2020 report; cabinet
+  resignation January 2021); UK A-level algorithm (Ofqual 2020,
+  withdrawn under public and ministerial pressure); Michigan
+  MiDAS unemployment-fraud algorithm (2013–2015, ~93% false-
+  positive rate on auto-adjudicated cases, class-action
+  settlements); Apple Card credit-limit controversy (NY DFS
+  2021 investigation of Goldman Sachs); *US v. Meta Platforms*
+  housing-ad settlement (DOJ/HUD, June 2022, requiring Meta to
+  rebuild its ad-delivery system for housing)
 - AI Incident Database (incidentdatabase.ai) — Partnership on
   AI's curated incident registry
 
@@ -718,11 +750,18 @@ line to the Chief Trust Officer (role also newly created).
 - Mid-size technology vendor approached by a government customer
   to supply a biometric-matching and risk-scoring system for
   processing arrivals at a border
-- The use case sits inside the EU AI Act's high-risk category;
-  some near-neighbors sit inside Article 5 prohibitions
-  <!-- needs-research: verify the exact Article 5 scope for
-  biometric categorization, remote identification, and migration /
-  asylum / border contexts against the final consolidated text -->
+- The use case sits inside the EU AI Act's high-risk category
+  (Annex III, point 7 — migration, asylum, and border-control
+  management); some near-neighbors sit inside Article 5
+  prohibitions, specifically Article 5(1)(g) (biometric
+  categorisation inferring race, political opinions, trade-union
+  membership, religion or belief, sex life, or sexual
+  orientation) and Article 5(1)(h) (real-time remote biometric
+  identification in publicly accessible spaces for law
+  enforcement, subject to the narrow serious-crime / imminent-
+  threat / missing-persons exceptions clarified in the
+  Commission's February 2025 *Guidelines on Prohibited AI
+  Practices*)
 - The contract would represent 15% of the company's annual
   revenue
 - The engineering team believes the technical work is routine;
@@ -932,13 +971,14 @@ vocabulary.
    - NIST AI 100-1 — *AI Risk Management Framework (AI RMF 1.0)*
    - NIST AI 600-1 — *Generative AI Profile*
    - G7 Hiroshima AI Process — Code of Conduct for Organizations
-     Developing Advanced AI Systems and Reporting Framework
-     <!-- needs-research: confirm the most current publication and
-     any 2025-2026 revisions -->
-   - EU AI Act — Articles 5, 13, 14, and the Fundamental Rights
-     Impact Assessment provisions (consolidated OJ text)
-     <!-- needs-research: lock the citation to the published
-     Official Journal reference -->
+     Developing Advanced AI Systems (October 2023) and the OECD
+     HAIP Reporting Framework (launched 7 February 2025; first
+     submissions published April 2025)
+   - EU AI Act — Regulation (EU) 2024/1689 of the European
+     Parliament and of the Council of 13 June 2024, OJ L series,
+     12 July 2024 — Articles 5 (prohibited practices), 13
+     (transparency), 14 (human oversight), and 27 (Fundamental
+     Rights Impact Assessment)
 
 2. **Foundational articles and books**
    - Brent Mittelstadt — "Principles alone cannot guarantee ethical
@@ -966,14 +1006,19 @@ vocabulary.
 - Daron Acemoglu & Simon Johnson — *Power and Progress*
 - Shannon Vallor — *Technology and the Virtues*
 - Joy Buolamwini — *Unmasking AI*
-- UN AI Advisory Body — final report and successor publications
-  <!-- needs-research: refresh against the current UN publication
-  state -->
+- UN High-Level Advisory Body on Artificial Intelligence —
+  *Governing AI for Humanity* final report (19 September 2024)
+  and successor publications flowing into the UN Global Digital
+  Compact and the proposed Independent International Scientific
+  Panel on AI
 - OECD AI Policy Observatory — ongoing jurisdictional and
   implementation updates
 - Published responsible-AI transparency reports from major AI
-  developers and deployers
-  <!-- needs-research: assemble a current reading list -->
+  developers and deployers — e.g., Microsoft *Responsible AI
+  Transparency Report* (2024 and 2025 editions), Google
+  *Responsible AI Progress Report*, Anthropic's *Responsible
+  Scaling Policy* and model system cards, and periodic Meta AI
+  and integrity transparency disclosures
 
 See also `resources.md` in this module for the running reading list.
 
