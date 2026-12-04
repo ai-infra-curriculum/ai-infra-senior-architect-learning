@@ -1164,15 +1164,10 @@ through legal, communications, and the executive office.
 - Published AI-industry board and audit-committee disclosures
   on reputational-risk management, external-communications
   controls, and advocacy-spend oversight
-  <!-- needs-research: assemble a current short list of
-  AI-industry board-level disclosure patterns at time of use -->
 - Freedom of Information Act (US), EU transparency-regulation,
   and equivalent regimes — read specifically for what the
   organization's communications with regulators do and do not
   become public
-  <!-- needs-research: refresh the state of FOIA and equivalent
-  transparency regimes relevant to AI-regulator communications
-  at time of use -->
 
 **Scenario:** On a Monday morning, the organization's public
 blog post from a senior researcher the previous Friday — a
@@ -1632,58 +1627,35 @@ library, and the same measurement regime.
    - EU Regulation 2024/1689 (EU AI Act) — read with emphasis
      on the implementing-act and delegated-act consultation
      docket maintained by the European AI Office
-     <!-- needs-research: confirm the current state of EU AI
-     Act implementing-act and delegated-act consultations at
-     time of use -->
    - NIST AI 100-1 (AI RMF 1.0), NIST AI 600-1 (Generative AI
      Profile), and the NIST AI workshop and comment-docket
      cadence
-     <!-- needs-research: refresh the NIST AI docket at time
-     of use -->
    - ISO/IEC JTC 1/SC 42 published standards (ISO/IEC 42001,
      23894, 22989, 23053) and the active work-item register
-     <!-- needs-research: refresh SC 42 published standards
-     and active work items at time of use -->
    - MLCommons benchmark specifications (MLPerf suite;
      AILuminate; MedPerf) and governance documents
-     <!-- needs-research: refresh the MLCommons landscape at
-     time of use -->
    - OpenSSF SLSA and Sigstore specifications; Linux Foundation
      AI & Data project governance documents; OWASP Top 10 for
      LLM Applications
-     <!-- needs-research: refresh these frameworks at time of
-     use -->
    - IEEE P7000-series ethics-and-transparency standards
-     <!-- needs-research: refresh the IEEE AI-standards docket
-     at time of use -->
    - OECD AI Principles and the OECD AI Policy Observatory
      publication set; G7 Hiroshima AI Process documents;
      Council of Europe AI Framework Convention; UN AI
      Advisory Body final report and Global Digital Compact
      process documents
-     <!-- needs-research: refresh the OECD / G7 / Council of
-     Europe / UN AI governance landscape at time of use -->
    - AI Safety Summit outputs (Bletchley, Seoul, Paris, and
      successors) and AISI (US) / AISI-UK published materials
-     <!-- needs-research: refresh the AI Safety Summit and
-     AISI network cadence at time of use -->
    - US state AI law primary sources with open rulemaking
      dockets (Colorado AI Act, California ADMT regulations,
      NYC Local Law 144, Illinois BIPA, and the growing state
      employment / insurance / lending AI laws)
-     <!-- needs-research: refresh US state AI law effective
-     dates and open rulemakings at time of use -->
    - Sectoral regulator AI-adjacent materials (FTC, FDA, SEC,
      OCC, FINRA, EEOC, HHS OCR, CFPB; UK ICO, CMA, Ofcom;
      EC sectoral directorates; MAS, HKMA, FSA, BaFin, AMF
      international equivalents)
-     <!-- needs-research: refresh the state of sectoral
-     regulator AI guidance at time of use -->
    - Freedom of Information Act (US) and equivalent
      transparency regimes, read for their implications on the
      organization's regulator-communications record
-     <!-- needs-research: refresh FOIA and equivalent
-     transparency-regime guidance at time of use -->
 
 4. **Industry, policy, and technical reference corpora**
    - Senior-executive and senior-researcher essay and
@@ -1693,30 +1665,19 @@ library, and the same measurement regime.
      OpenAI research, Google DeepMind, Meta FAIR / GenAI,
      Microsoft Research AI, Mistral, Cohere, Stability AI,
      Hugging Face
-     <!-- needs-research: refresh the senior-executive and
-     senior-researcher essay and research-blog landscape at
-     time of use -->
    - Keynote-and-conference-talk archive — NeurIPS, ICML,
      ICLR, FAccT, ACL invited talks; NVIDIA GTC, Google I/O,
      Microsoft Build, AWS Re:Invent keynotes
-     <!-- needs-research: refresh the senior-AI keynote and
-     conference-talk archive at time of use -->
    - Long-form-interview archive — Latent Space, No Priors,
      Dwarkesh Patel, The Cognitive Revolution, Lex Fridman,
      Hard Fork, Odd Lots, The Information's 411, MIT Tech
      Review podcasts
-     <!-- needs-research: refresh the AI-adjacent long-form
-     podcast landscape at time of use -->
    - Published competition-authority reports on AI-industry
      structure (FTC 6(b), DOJ, UK CMA, European Commission,
      BKartA) — reinforced from MOD-407 and MOD-408
-     <!-- needs-research: refresh competition-authority
-     reports at time of use -->
    - Primary-source FTC / ICO / DPA / sectoral-regulator
      consent-decree and settlement orders with ongoing
      communications-compliance obligations
-     <!-- needs-research: refresh the regulator-consent-order
-     catalog at time of use -->
 
 ### Supplementary Resources
 
@@ -1725,20 +1686,14 @@ library, and the same measurement regime.
   executive public-statement liability, Regulation FD
   exposure for public companies, and crisis communications
   under disclosure regimes
-  <!-- needs-research: confirm current editions and any
-  AI-industry-specific supplements at time of use -->
 - Published peer-review and program-committee guidelines from
   NeurIPS, ICML, ICLR, FAccT, ACL, ACM, IEEE (as applicable
   to the organization's research-program posture; reinforced
   from MOD-404)
-  <!-- needs-research: refresh program-committee guidelines
-  at time of use -->
 - Industry-analyst thought-leadership frameworks — Gartner
   Hype Cycle methodology, Forrester Wave methodology, IDC
   MarketScape methodology — read for how the analyst firms
   encode thought-leadership signal into evaluations
-  <!-- needs-research: refresh analyst-firm methodology
-  publications at time of use -->
 - AI Incident Database and Partnership on AI AI Incident Hub
   — read for communications-response pattern precedents
   (reinforced from MOD-405)
@@ -1746,8 +1701,6 @@ library, and the same measurement regime.
   (CAIQ, CAIQ-AI) vendor-questionnaire corpora — read as
   reference documents for the "what counterparties ask about
   our public positions during diligence" surface
-  <!-- needs-research: confirm current questionnaire versions
-  at time of use -->
 
 See also `resources.md` in this module for the running reading list.
 
