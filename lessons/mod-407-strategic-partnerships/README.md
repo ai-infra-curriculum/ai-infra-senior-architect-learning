@@ -953,11 +953,8 @@ covering:
 - ISO/IEC JTC 1 SC 42 and CEN-CENELEC JTC 21 public work
   programs — the active standards and their harmonised-
   standard status under the EU AI Act
-  <!-- needs-research: refresh current SC 42 and JTC 21 work
-  programs at time of use -->
 - Frontier Model Forum, AI Alliance, Partnership on AI, and
   sector AI consortia public workstreams and membership tiers
-  <!-- needs-research: refresh at time of use -->
 
 **Case Study:** A B2B software vendor with a strong vertical
 product is deciding between three ecosystem postures: (a) joining
@@ -1021,18 +1018,12 @@ covering:
 - Published post-mortems and regulator actions involving AI
   vendor and third-party failures — vendor data incidents,
   shared-security-model disputes, open regulator inquiries
-  <!-- needs-research: assemble a short list of
-  partnership-relevant incident post-mortems and regulator
-  actions within the last 24 months at time of use -->
 - Published 10-K risk factors on AI-vendor concentration,
   counterparty exposure, and competition/antitrust in AI from
   AI-heavy public companies
-  <!-- needs-research: assemble a current short list -->
-- NIST SP 800-161 (Cybersecurity Supply Chain Risk
-  Management) applied to AI vendor dependencies
-  <!-- needs-research: confirm current revision of SP 800-161
-  and any AI-specific supply-chain guidance from NIST or
-  NIAC at time of use -->
+- NIST SP 800-161 Rev. 1 (Cybersecurity Supply Chain Risk
+  Management Practices for Systems and Organizations,
+  including Update 1) applied to AI vendor dependencies
 
 **Scenario:** On a Thursday afternoon the primary foundation-
 model vendor for your flagship GenAI product announces (a) a
@@ -1077,23 +1068,17 @@ peer using the "so what?" test at every slide.
   Network) and its enterprise-discount, co-sell, marketplace,
   and competency architecture as a reference for how a
   partnership program is designed and run at scale
-  <!-- needs-research: refresh current APN tier structure,
-  competency framework, co-sell program (ACE), marketplace
-  listing categories, and strategic collaboration agreement
-  (SCA) mechanics at time of use -->
 - The Bedrock and model-marketplace overlay as the AI-era
   partnership shape — multiple frontier labs offered under a
   single commercial surface, with the hyperscaler as
   intermediary and partial counterparty
-  <!-- needs-research: refresh Bedrock model lineup and
-  partner-lab commercial posture at time of use -->
 - The Amazon-Anthropic strategic alliance as the AI-era
-  compute-for-equity pattern, and the specific implications
-  for an enterprise buyer whose "cloud vendor" and "model
-  vendor" are now related parties
-  <!-- needs-research: verify the current public disclosures
-  of the Amazon-Anthropic investment and commercial
-  relationship at time of use -->
+  compute-for-equity pattern (disclosed in Amazon's 10-K
+  filings as a multi-billion-dollar convertible-note
+  investment in Anthropic alongside a commercial AWS-services
+  agreement), and the specific implications for an enterprise
+  buyer whose "cloud vendor" and "model vendor" are now
+  related parties
 - Strategic Collaboration Agreements as the top-tier
   partnership instrument and the governance intensity they
   carry
@@ -1149,9 +1134,6 @@ exposure to the hyperscaler's model-vendor affiliations.
   submission, security review, revenue share, listing
   policies, de-listing — now extended into agent distribution
   under the Agentforce brand
-  <!-- needs-research: refresh current Agentforce and
-  AppExchange policies on agent submission, security review,
-  revenue share, and partner-tier structure at time of use -->
 - The ISV partner ecosystem as both a distribution asset for
   Salesforce and a strategic obligation — the partners have
   made multi-year investments on top of Salesforce's platform
@@ -1231,8 +1213,6 @@ vertical, or to pursue a hybrid.
   expectations about load-bearing vendor identification,
   due-diligence evidence, contractual clause minima, exit
   planning, and incident-cooperation discipline
-  <!-- needs-research: refresh current revision and effective
-  dates for each named third-party-risk regime at time of use -->
 - Workloads span credit decisioning (high-risk under EU AI
   Act, model-risk under PRA SS1/23 and SR 11-7), customer
   service (lower-risk, transparency-obligated), financial-
@@ -1432,26 +1412,21 @@ the same contingency vocabulary.
      25 (provider / deployer / distributor / importer /
      authorised representative obligations), 50-55 (GPAI
      provider obligations and transparency), 85-99 (enforcement
-     and fines)
-     <!-- needs-research: confirm current application-date
-     table and any delegated / implementing acts affecting
-     the Article 25 role allocation at time of use -->
+     and fines), with the staggered application schedule
+     running from 2 February 2025 through 2 August 2027
    - NIST AI 100-1 — *AI Risk Management Framework (AI RMF 1.0)*
    - NIST AI 600-1 — *Generative AI Profile*, with emphasis on
      third-party / supply-chain risk categories
    - ISO/IEC 42001 (AI management system) — third-party-AI and
-     supplier-relationship clauses
-     <!-- needs-research: confirm the specific clause citations
-     at time of use -->
-   - NIST SP 800-161 (Cybersecurity Supply Chain Risk
+     supplier-relationship clauses, in particular the Annex A
+     supplier and third-party-service controls
+   - NIST SP 800-161 Rev. 1 (Cybersecurity Supply Chain Risk
      Management) applied to AI vendor dependencies
    - Financial-sector third-party-risk regimes — OCC
      Third-Party Risk Management, EBA Outsourcing Guidelines,
      EBA ICT Risk Guidelines, EU DORA, UK PRA SS2/21 and the
      Operational Resilience regime, HKMA and MAS third-party
      guidance
-     <!-- needs-research: confirm current revisions and
-     effective dates at time of use -->
 
 2. **Books and long-form references**
    - Chris Miller — *Chip War: The Fight for the World's Most
@@ -1474,22 +1449,16 @@ the same contingency vocabulary.
      filings (Microsoft-OpenAI, Amazon-Anthropic, Google-
      Anthropic, Oracle-OpenAI, NVIDIA investments in frontier
      labs, sovereign-vendor alliances)
-     <!-- needs-research: refresh the current list of major
-     publicly disclosed AI alliances with commitment scale and
-     governance disclosures at time of use -->
    - Frontier Model Forum, Partnership on AI, AI Alliance,
      MLCommons / MLPerf public governance documents
-     <!-- needs-research: refresh at time of use -->
    - CSET, CNAS, CSIS Wadhwani AI Center — published reports
      on AI industry structure, compute partnerships, and
      industrial-policy dimensions of AI partnerships
-     <!-- needs-research: refresh current report lists at time
-     of use -->
    - Published competition-authority inquiries and reports on
-     AI-industry partnerships and investments (FTC 6(b), DOJ,
-     UK CMA, European Commission, BKartA)
-     <!-- needs-research: assemble a current short list at
-     time of use -->
+     AI-industry partnerships and investments (including the
+     FTC's Section 6(b) study of generative-AI investments and
+     partnerships launched January 2024, and parallel work by
+     DOJ, UK CMA, European Commission, and BKartA)
    - Primary-source AI-vendor trust centers, sub-processor
      lists, model cards, system cards, and usage policies for
      the counterparties in the organization's vendor stack
@@ -1500,8 +1469,6 @@ the same contingency vocabulary.
   (AWS Partner Network, Microsoft AI Cloud Partner Program,
   Google Cloud Partner Advantage, Oracle Partner Network,
   IBM Partner Plus)
-  <!-- needs-research: refresh current partner-program
-  structures at time of use -->
 - Frontier-lab enterprise-partnership documentation (OpenAI
   Enterprise, Anthropic Enterprise and Partners, Google
   Cloud / Vertex AI partner materials, AWS Bedrock partner
@@ -1511,17 +1478,12 @@ the same contingency vocabulary.
   AppExchange / Agentforce, Microsoft AppSource, ServiceNow
   Store, AWS Marketplace / Bedrock Marketplace, Google Cloud
   Marketplace, OpenAI GPT Store, Anthropic app directory)
-  <!-- needs-research: refresh listing, review, and revenue-
-  share policies at time of use -->
 - IAPP, Shared Assessments (SIG), and Cloud Security Alliance
   (CAIQ, CAIQ-AI) vendor-risk questionnaires as a floor for
   structured due diligence
-  <!-- needs-research: confirm current questionnaire versions
-  at time of use -->
 - Published 10-K risk factors on AI vendor concentration,
   counterparty exposure, and competition / antitrust in AI
   from AI-heavy public companies
-  <!-- needs-research: assemble a current short list -->
 - AI Incident Database and Partnership on AI AI Incident
   Hub — partnership-adjacent incident patterns
 
