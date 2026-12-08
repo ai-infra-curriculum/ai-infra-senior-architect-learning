@@ -1935,43 +1935,27 @@ away triggers, and the same measurement regime.
      Microsoft Research AI, Mistral, Cohere, xAI, DeepSeek,
      Qwen / Alibaba, Hugging Face, AI2 (reinforced from
      MOD-404 and MOD-409)
-     <!-- needs-research: refresh the frontier-lab research-
-     blog corpus at time of use -->
 
 3. **Physical-infrastructure primary sources**
    - EIA *Short-Term Energy Outlook* and *Annual Energy
      Outlook*, IEA *World Energy Outlook* and *Electricity
      Outlook*
-     <!-- needs-research: refresh the EIA and IEA published
-     forecasts at time of use -->
    - ERCOT, PJM, MISO, SPP, CAISO, NYISO, ISO-NE published
      interconnection-queue and capacity-market reports;
      TenneT, 50Hertz, RTE, National Grid ESO; TEPCO, KEPCO
      equivalents
-     <!-- needs-research: refresh the ISO interconnection-
-     queue and capacity-market reports at time of use -->
    - FERC Order 2023 and successor orders on large-load
      interconnection
-     <!-- needs-research: refresh FERC large-load
-     interconnection posture at time of use -->
    - NRC SMR licensing materials; NuScale, X-energy, Kairos,
      GE Hitachi BWRX-300, Westinghouse AP300, TerraPower
      Natrium, Oklo vendor status; hyperscaler-nuclear PPA
      announcements
-     <!-- needs-research: refresh the SMR licensing and
-     hyperscaler-nuclear PPA landscape at time of use -->
    - Uptime Institute *Global Data Center Survey* and
      related annual publications
-     <!-- needs-research: refresh the Uptime Institute
-     survey corpus at time of use -->
    - WRI Aqueduct and UN WWAP water-stress-mapping
      materials
-     <!-- needs-research: refresh the water-stress-mapping
-     corpus at time of use -->
    - IFRS S1 / S2, CSRD and ESRS E1, US SEC climate-
      disclosure rule status
-     <!-- needs-research: refresh the climate-disclosure
-     regime status at time of use -->
 
 4. **Geopolitics, industrial policy, and regulatory primary sources**
    - Chris Miller — *Chip War* (reinforced from MOD-406 and
@@ -1982,47 +1966,33 @@ away triggers, and the same measurement regime.
    - BIS AI-and-advanced-computing rules; OFAC AI-adjacent
      sanctions materials; EU Dual-Use Regulation; UK
      Export Control Joint Unit guidance; METI materials
-     <!-- needs-research: refresh the export-control rule
-     corpus at time of use -->
    - EU Regulation 2024/1689 (EU AI Act) and the ongoing
      implementing-act and delegated-act consultations;
      European AI Office published materials; CEN-CENELEC
      JTC 21 materials
-     <!-- needs-research: refresh the EU AI Act
-     implementation landscape at time of use -->
    - NIST AI 100-1 and 600-1, AISI (US) and AISI-UK
      published materials, OECD AI Policy Observatory,
      G7 Hiroshima AI Process, Council of Europe AI
      Framework Convention, UN AI Advisory Body
      (reinforced from MOD-405 and MOD-409)
-     <!-- needs-research: refresh the international AI-
-     governance corpus at time of use -->
    - US state AI law primary sources (Colorado AI Act,
      Texas TRAIGA, California AB 2013 / SB 942 / ADMT,
      Illinois BIPA, NYC Local Law 144) and sector-
      specific state-regulator corpora
-     <!-- needs-research: refresh the US state AI law
-     effective-date and rulemaking docket at time of use -->
    - AI-industry litigation docket primary sources — NYT
      v. OpenAI, Authors Guild v. OpenAI, Andersen v.
      Stability AI and equivalents, Getty v. Stability AI,
      EU music-publisher training-data cases, competition-
      authority AI docket (FTC, DOJ, EC, CMA, BKartA)
-     <!-- needs-research: refresh the AI-industry
-     litigation docket at time of use -->
 
 5. **Workforce, organization, and the human-capital frontier**
    - Daron Acemoglu and Simon Johnson — *Power and Progress*
    - Erik Brynjolfsson, Andrew McAfee, and co-author
      publications on AI-and-labor dynamics; NBER Economics
      of Artificial Intelligence conference corpus
-     <!-- needs-research: refresh the AI-and-labor-economics
-     corpus at time of use -->
    - OECD, WEF, McKinsey Global Institute, Goldman Sachs,
      Anthropic Economic Index publications on the AI-
      workforce trajectory
-     <!-- needs-research: refresh the AI-workforce-
-     trajectory publication corpus at time of use -->
    - Peter Drucker — *The Essential Drucker* and *Managing
      in a Time of Great Change*
 
@@ -2032,13 +2002,9 @@ away triggers, and the same measurement regime.
   questions, Manifold AI-related markets, Open
   Philanthropy AI timelines work — as reference forecast-
   track-record corpora
-  <!-- needs-research: refresh the AI-forecast-track-record
-  landscape at time of use -->
 - AI Index (Stanford HAI), State of AI Report (Air Street
   Capital), Epoch AI publications — as reference annual
   landscape documents
-  <!-- needs-research: refresh these annual landscape
-  documents at time of use -->
 - Published senior-executive and senior-researcher essays
   on the future of AI infrastructure (reinforced from
   MOD-409) — Paul Graham, Benedict Evans, Simon Willison,
@@ -2046,9 +2012,6 @@ away triggers, and the same measurement regime.
   Jason Wei, Nathan Lambert, Horace He; Anthropic research,
   OpenAI research, Google DeepMind research, Meta FAIR /
   GenAI, Microsoft Research AI
-  <!-- needs-research: refresh the senior-executive and
-  senior-researcher essay-and-research-blog landscape at
-  time of use -->
 - Primary-source national AI strategy documents — US (NSCAI,
   National AI R&D Strategic Plan, Executive Orders on AI),
   EU (EU AI Strategy, European AI Office roadmap), UK (AI
@@ -2057,19 +2020,13 @@ away triggers, and the same measurement regime.
   Strategy 2.0), India (IndiaAI Mission), Canada (Pan-
   Canadian AI Strategy), Australia (Safe and Responsible
   AI)
-  <!-- needs-research: refresh the national AI strategy
-  corpus at time of use -->
 - McKinsey, BCG, Bain, Deloitte, PwC, EY, KPMG AI-industry
   publications — read critically, with the explicit
   anti-"consulting-report-as-forecast" discipline
-  <!-- needs-research: refresh the consulting-firm AI
-  publication corpus at time of use -->
 - Industry-analyst thought-leadership frameworks — Gartner
   AI Hype Cycle, Forrester AI Wave, IDC AI MarketScape —
   read for how analyst firms encode trajectory into
   evaluations (reinforced from MOD-409)
-  <!-- needs-research: refresh analyst-firm methodology
-  publications at time of use -->
 
 See also `resources.md` in this module for the running reading list.
 
