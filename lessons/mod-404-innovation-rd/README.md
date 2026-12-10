@@ -68,17 +68,16 @@ By the end of this module, you will be able to:
      bets with explicit kill criteria
    - Rebalance the mix annually; a portfolio drifting entirely to H1
      is a dying business, one drifting to H3 is a prospectus
-     <!-- needs-research: cite Baghai, Coley, White (The Alchemy of
-     Growth) and any current McKinsey R&D survey on realistic horizon
-     mix percentages for established enterprises -->
+     (Baghai, Coley, White, *The Alchemy of Growth*, 1999; see also
+     McKinsey's "Enduring Ideas: The three horizons of growth" for
+     the running retrospective)
 
 2. **Selection and prioritization**
    - The Heilmeier Catechism (DARPA) as the project-pitch discipline:
      what are you trying to do, how is it done today, what is new,
      who cares, what are the risks, how much will it cost, how long
      will it take, what are the mid-term and final exams for success
-     <!-- needs-research: cite the canonical DARPA / Heilmeier source
-     for the catechism rather than secondary summaries -->
+     (canonical source: darpa.mil/about/heilmeier-catechism)
    - Expected-value framing for research bets (probability of success
      × value if successful × portfolio correlation discount)
    - Weighted shortest job first, bang-for-buck, and real-options
@@ -106,9 +105,9 @@ By the end of this module, you will be able to:
 
 5. **Stage gates for AI R&D**
    - Stage-Gate (Robert Cooper) adapted for AI/ML: idea → feasibility
-     → prototype → pilot → productionization → scale
-     <!-- needs-research: confirm whether Cooper has published an
-     AI-specific adaptation and cite if so -->
+     → prototype → pilot → productionization → scale (Cooper's 5th
+     edition, 2017, folds in Agile and lean practice but is not
+     AI-specific; the AI/ML framing here is our adaptation)
    - Evidence required at each gate (benchmark, ablation, offline
      eval, online eval, shadow deployment, cost-per-unit, safety
      signoff)
@@ -130,9 +129,10 @@ By the end of this module, you will be able to:
 7. **Open innovation strategy**
    - Chesbrough's open-innovation thesis: valuable ideas enter and
      leave the firm through many channels; the boundary is permeable
-     by design
-     <!-- needs-research: anchor citations to Chesbrough's original
-     book / HBR article rather than paraphrased summaries -->
+     by design (Chesbrough, *Open Innovation: The New Imperative for
+     Creating and Profiting from Technology*, Harvard Business School
+     Press, 2003; and "The Era of Open Innovation", MIT Sloan
+     Management Review 44(3), Spring 2003)
    - The spectrum: internal-only research, consortia, joint ventures,
      academic collaborations, open-source contribution, standards
      participation, external challenges and prizes
@@ -141,9 +141,9 @@ By the end of this module, you will be able to:
    - Academic partnerships — university labs, endowed chairs, visiting
      researcher programs, sponsored PhD programs
    - National-lab and government partnerships (DOE labs, DARPA
-     programs, EU Horizon Europe, UKRI)
-     <!-- needs-research: refresh the list of currently active major
-     AI-relevant public programs at time of use -->
+     programs, EU Horizon Europe — the 2026-2027 work programme
+     includes the RAISE "CERN for AI" pilot — and UKRI; refresh this
+     list against current calls at time of use)
    - Industry consortia (MLCommons, LF AI & Data, Partnership on AI)
      and when a consortium is a genuine force-multiplier vs. a logo
      wall
@@ -163,9 +163,13 @@ By the end of this module, you will be able to:
 10. **IP strategy for AI**
     - What is actually patentable in AI (methods, architectures,
       training techniques, inference systems) vs. what is better
-      kept as trade secret
-      <!-- needs-research: confirm current USPTO, EPO, and UK IPO
-      guidance on AI-invention patentability and inventorship -->
+      kept as trade secret (per the USPTO's February 2024
+      "Inventorship Guidance for AI-Assisted Inventions", the EPO
+      Guidelines for Examination updated March 2024, and the UK
+      Court of Appeal's 2024 *Emotional Perception* ruling: AI
+      systems cannot be named inventors, and an AI invention still
+      needs a human-made significant contribution plus a technical
+      effect outside the network to survive examination)
     - Data as a moat — proprietary training data, feedback loops,
       and the "data flywheel" as the real competitive asset for most
       enterprises
@@ -177,9 +181,11 @@ By the end of this module, you will be able to:
 
 11. **Foundation-model era IP questions**
     - Training-data copyright exposure and the state of litigation
-      <!-- needs-research: assemble a current reading list of the
-      major foundation-model training-data lawsuits, their stage,
-      and any decided holdings -->
+      (anchor cases to watch as of late 2026: *NYT v. OpenAI &
+      Microsoft* S.D.N.Y., *Authors Guild v. OpenAI* / OpenAI
+      copyright MDL, *Getty Images v. Stability AI* in the UK and
+      US, and the $1.5B *Bartz v. Anthropic* training-data
+      settlement; refresh via a live tracker — see Week 4)
     - Output ownership and the user-content question
     - IP indemnification from model vendors (what it actually covers,
       what the caps are, and when it is worth the premium)
@@ -252,9 +258,9 @@ mod-404-innovation-rd/
   H2, no graduation" trap
 
 **Readings:**
-- Baghai, Coley, White — *The Alchemy of Growth* (horizon framework,
-  selected chapters)
-  <!-- needs-research: confirm a specific edition / chapter citation -->
+- Baghai, Coley, White — *The Alchemy of Growth: Kickstarting and
+  Sustaining Growth in Your Company* (Perseus Publishing, 1999) —
+  chapters 1-3 on the three-horizon framework
 - The Heilmeier Catechism — DARPA primary source
 - Clayton Christensen — *The Innovator's Dilemma* (selected chapters
   on disruption and resource allocation)
@@ -281,12 +287,14 @@ version.
   business-unit cross-charges, and the trade-offs of each
 - Research compute as a budget line — how capacity planning for
   training clusters differs from production capacity planning
-  <!-- needs-research: cite public sources on frontier-training
-  compute costs and implied R&D-intensity benchmarks -->
+  (for order-of-magnitude benchmarks see the Stanford HAI *AI Index
+  Report* chapter 1 on R&D — frontier training compute doubling
+  roughly every five months — and Epoch AI's "rising costs of
+  training frontier AI models" tracking ~2.4x/year growth)
 
 **Readings:**
-- Robert G. Cooper — *Winning at New Products* (Stage-Gate)
-  <!-- needs-research: confirm current edition -->
+- Robert G. Cooper — *Winning at New Products: Creating Value
+  Through Innovation*, 5th edition (Basic Books, 2017) — Stage-Gate
 - Steve Blank — *The Four Steps to the Epiphany* (customer
   discovery as a research discipline)
 - Rita McGrath — *Discovery-Driven Planning* (HBR, 1995)
@@ -332,9 +340,12 @@ in 90 days.
 - *Accelerate* — Forsgren, Humble, Kim (flow, lead time, batch size
   — read as applied to research throughput, not just delivery)
 - Published research-to-production retrospectives from large AI labs
-  <!-- needs-research: select 2-3 primary-source engineering-blog
-  posts (DeepMind, Google Research, Meta AI, etc.) documenting a
-  specific research-to-production transition -->
+  — e.g. Meta's "Bringing Llama 3 to life" (Engineering at Meta,
+  August 2024) on data, training, and inference at scale; Google's
+  TFX paper (*TFX: A TensorFlow-Based Production-Scale Machine
+  Learning Platform*, KDD 2017) on moving ML from months to weeks
+  into production; and the DeepMind AlphaFold engineering
+  retrospective materials around the 2023 Lasker Award
 
 **Exercise:** Draft a one-page memo to the CTO proposing a
 research-to-production pipeline for the organization. Include the
@@ -377,12 +388,14 @@ charter commitment → operating-spec control without jumping gaps.
 - Douglas Smith & Robert Alexander — *Fumbling the Future: How
   Xerox Invented, Then Ignored, the First Personal Computer* (PARC
   as the canonical graduation-failure case)
-- WIPO — selected materials on AI and intellectual property
-  <!-- needs-research: cite the current WIPO AI-and-IP resource
-  page or policy brief -->
-- Primary-source AI training-data litigation trackers
-  <!-- needs-research: identify a credible, continuously updated
-  tracker and cite it rather than news summaries -->
+- WIPO — *Generative AI: Navigating Intellectual Property* (March
+  2024) and the running WIPO Conversation on IP and Frontier
+  Technologies proceedings as the current resource set
+- Primary-source AI training-data litigation trackers — e.g. the
+  AI Copyright Case Tracker and Lawsuits v. OpenAI Tracker at
+  *ChatGPT Is Eating the World* (chatgptiseatingtheworld.com),
+  which link to docket entries and opinion excerpts rather than
+  secondary news summaries
 
 **Case Study:** Your organization is asked to co-found a pre-
 competitive industry consortium on AI evaluation standards with four
@@ -406,9 +419,13 @@ open-source stewardship).
   venture — each has a historical track record and a known failure
   mode
 - Bell Labs, PARC, IBM Research, Microsoft Research, DeepMind,
-  OpenAI, Anthropic, Meta AI as operating-model case studies
-  <!-- needs-research: verify current lab structures and recent
-  reorganizations before relying on these as live examples -->
+  OpenAI, Anthropic, Meta AI as operating-model case studies (the
+  frontier-lab structures shift frequently — e.g. the 2023
+  Google-DeepMind merger, OpenAI's 2025-2026 split into AGI
+  Foundations / Multimodal / Robotics research groups, Anthropic's
+  flat "Member of Technical Staff" model — re-verify the
+  org-chart assumptions before using any of these as a live
+  template)
 - Dual career ladders and compensation design — making the
   researcher-track distinguished engineer a credible career
   destination
@@ -465,9 +482,11 @@ organization is today. See `exercises/exercise-04-roadmap.md`.
 - *The Pyramid Principle* — Barbara Minto (reinforced from MOD-402
   for the board-facing format)
 - Published board-level innovation disclosures from public AI-
-  heavy companies (10-K R&D sections, investor-day decks)
-  <!-- needs-research: assemble a short reading list of current
-  public disclosures to study as examples -->
+  heavy companies (10-K R&D sections, investor-day decks) —
+  e.g. Alphabet's FY2025 10-K on "Alphabet-level activities" as
+  centralized frontier-AI R&D (~$61B total R&D), Meta's FY2025
+  10-K showing $57.4B R&D up 31% YoY, and Microsoft's FY2026 10-K
+  "R&D compute capacity, AI talent, and data" disclosures
 
 **Scenario:** The organization's most visible H2 bet — a
 foundation-model-powered product your CEO personally championed —
@@ -543,9 +562,10 @@ and Chief Product Officer.
 - Options on the table: (a) build an internal frontier-training
   program, (b) deepen a foundation-model-vendor alliance, (c) found
   a jointly funded research consortium, (d) acquire a research
-  lab
-  <!-- needs-research: refresh the list of recent large AI-lab
-  acquisitions / acqui-hires with publicly disclosed structures -->
+  lab — recent reference points for the acqui-hire-via-license
+  structure include Microsoft–Inflection (~$650M, 2024),
+  Google–Character.AI (~$2.7B, 2024), and Google–Windsurf ($2.4B,
+  2025); refresh before pitching
 - Board is willing to commit a multi-year R&D investment but wants
   a defensible answer on "build vs. partner vs. buy"
 
@@ -728,9 +748,11 @@ same operating-model assumptions.
    - Rita McGrath, HBR: "Discovery-Driven Planning" (1995)
    - Gary Pisano, HBR: "You Need an Innovation Strategy"
    - Primary-source AI-lab engineering retrospectives on research-
-     to-production transitions
-     <!-- needs-research: select 3-5 current primary-source blog
-     posts or papers -->
+     to-production transitions — e.g. Meta Engineering, "Bringing
+     Llama 3 to life" (2024); Google Research, *TFX: A
+     TensorFlow-Based Production-Scale Machine Learning Platform*
+     (KDD 2017); DeepMind's AlphaFold engineering materials
+     accompanying the 2023 Lasker Award
 
 ### Supplementary Resources
 
@@ -738,8 +760,9 @@ same operating-model assumptions.
 - Steve Blank — *The Four Steps to the Epiphany*
 - Peter Sims — *Little Bets*
 - Will Larson — *Staff Engineer* (dual-ladder design)
-- WIPO — AI and intellectual property policy materials
-  <!-- needs-research: confirm current WIPO publication -->
+- WIPO — *Generative AI: Navigating Intellectual Property* (WIPO,
+  March 2024) plus the WIPO Conversation on IP and Frontier
+  Technologies proceedings
 - MLCommons, LF AI & Data, Partnership on AI — consortium materials
   as primary sources on current industry collaboration shape
 - OECD and G7 Hiroshima AI Process outputs — for the international
