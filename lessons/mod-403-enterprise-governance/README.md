@@ -78,16 +78,15 @@ By the end of this module, you will be able to:
    - EU AI Act — risk tiers (prohibited, high-risk, limited-risk,
      minimal-risk), obligations by actor (provider / deployer /
      importer / distributor), and the general-purpose AI model
-     regime
-     <!-- needs-research: confirm current obligations timeline and
-     thresholds against the latest consolidated AI Act text and any
-     delegated/implementing acts -->
+     regime (Regulation (EU) 2024/1689, OJ L, 12.7.2024; entry
+     into force 1 Aug 2024 with phased application through 2027)
    - U.S. federal and state posture — NIST AI RMF 1.0 and the
      Generative AI Profile as the de facto U.S. control vocabulary;
-     state-level laws (e.g., Colorado AI Act, NYC Local Law 144)
-     and the direction of federal activity
-     <!-- needs-research: refresh federal AI executive-order /
-     agency-guidance posture current to the time of use -->
+     state-level laws (e.g., Colorado AI Act, NYC Local Law 144);
+     federal direction has shifted with EO 14179 (Jan 2025)
+     revoking EO 14110 and the subsequent rescission of inconsistent
+     portions of the earlier OMB AI memos — read the current
+     executive order and OMB guidance at time of use
    - UK, Canada, Singapore, Japan, and other jurisdictional regimes
      — principles-based vs. prescriptive approaches and the
      consequences for a global rollout
@@ -99,10 +98,10 @@ By the end of this module, you will be able to:
      device (predetermined change control plans), HIPAA interactions
    - Employment and HR: EEOC guidance on algorithmic hiring, NYC
      Local Law 144 bias-audit mandate
-   - Critical infrastructure and public sector: OMB M-24-10 and
-     successor memos, agency AI-use inventories
-     <!-- needs-research: verify the current OMB memo numbers and
-     agency inventory requirements -->
+   - Critical infrastructure and public sector: OMB M-24-10
+     (governance) and M-24-18 (acquisition), both superseded in
+     2025 by M-25-21 and M-25-22 respectively; annual public agency
+     AI-use-case inventories remain a baseline expectation
 
 5. **Standards as a common language**
    - ISO/IEC 42001 (AI management systems) as the ISMS-style
@@ -228,13 +227,11 @@ mod-403-enterprise-governance/
 
 **Readings:**
 - NIST AI RMF 1.0 — *Govern* function (NIST AI 100-1)
-- ISO/IEC 42001:2023 — AI management systems (clauses 4-6)
-  <!-- needs-research: confirm clause references against the current
-  published edition -->
-- *Governance of AI* — Center for the Governance of AI / academic
-  surveys (selected chapters)
-  <!-- needs-research: pick a canonical survey article and cite
-  directly -->
+- ISO/IEC 42001:2023 — AI management systems (clauses 4-6:
+  context, leadership, planning)
+- An academic or think-tank survey on AI governance (pick one
+  current at time of use — e.g., GovAI, Stanford HAI, or OECD
+  working papers on corporate AI governance practices)
 
 **Exercise:** Draft a one-page AI governance committee charter for an
 organization you know. See `exercises/exercise-01-case-study.md` for a
@@ -258,17 +255,16 @@ structured version.
 **Readings:**
 - NIST AI 100-1 (AI RMF 1.0) and NIST AI 600-1 (Generative AI
   Profile) — primary texts
-- Consolidated text of the EU AI Act (official Journal version)
-  <!-- needs-research: cite the final published Official Journal
-  reference, not a pre-vote draft -->
+- Consolidated text of the EU AI Act — Regulation (EU) 2024/1689,
+  OJ L, 12.7.2024 (available on EUR-Lex, CELEX 32024R1689)
 - SR 11-7 "Guidance on Model Risk Management" (Federal Reserve /
   OCC 2011-12) — the pre-AI foundation that most model risk teams
   will extend to GenAI
-- FDA: "Artificial Intelligence/Machine Learning (AI/ML)-Based
-  Software as a Medical Device (SaMD) Action Plan" and the
-  predetermined change control plan guidance
-  <!-- needs-research: refresh against the most recent FDA
-  publication at time of use -->
+- FDA guidance on AI-enabled device software — the AI/ML SaMD
+  Action Plan and the final Predetermined Change Control Plans
+  (PCCP) guidance for AI-enabled device software functions
+  (Dec 2024, reissued Aug 2025); refresh against the most recent
+  FDA publication at time of use
 
 **Case Study:** A global financial services firm must comply with EU
 AI Act (deployer + GPAI model provider obligations), SR 11-7, GDPR,
@@ -301,9 +297,10 @@ columns for each external regime it satisfies, gaps flagged).
   flow, not friction (selected chapters)
 - Google SRE book — error budgets as a governance pattern
 - OPA / Rego and policy-as-code primers (not for implementation —
-  for understanding the shape of enforceable policy)
-  <!-- needs-research: pick a canonical OPA whitepaper or docs page
-  to cite -->
+  for understanding the shape of enforceable policy); the Open
+  Policy Agent documentation (openpolicyagent.org/docs) and CNCF's
+  "Introducing Policy As Code: The Open Policy Agent" post are
+  canonical starting points
 
 **Exercise:** 1-page strategy memo recommending a specific governance
 investment — e.g., "stand up a model inventory + tiered review before
@@ -375,10 +372,11 @@ up (or reforming) an AI governance program.
 - Mitchell et al., "Model Cards for Model Reporting" (FAT* 2019)
 - Gebru et al., "Datasheets for Datasets"
 - SR 11-7 — model inventory and ongoing-monitoring expectations
-- EU AI Act — provider / deployer / GPAI obligations as applied to
-  third-party foundation models
-  <!-- needs-research: verify the current articles governing GPAI
-  model providers and downstream deployers -->
+- EU AI Act Chapter V (Articles 51-56) — classification of GPAI
+  models and GPAI models with systemic risk, obligations for all
+  GPAI providers (Art. 53) and additional obligations for
+  systemic-risk providers (Art. 55), as applied to third-party
+  foundation models
 
 **Exercise:** 3-year governance roadmap moving the organization from
 "spreadsheet inventory + ad-hoc review" to "registry-backed inventory
@@ -415,15 +413,19 @@ Quarterly milestones. See `exercises/exercise-04-roadmap.md`.
 
 **Readings:**
 - IIA: The Three Lines Model (2020)
-- COSO: *Enterprise Risk Management — Integrating with Strategy and
-  Performance* (selected chapters)
-  <!-- needs-research: confirm the current COSO ERM framework edition
-  and the AI-specific COSO supplement if available -->
+- COSO: *Enterprise Risk Management — Integrating with Strategy
+  and Performance* (2017 edition; selected chapters). COSO has
+  not published a formal AI-specific supplement; practitioner
+  guidance on applying COSO ERM to AI is available from the big-
+  four audit firms
 - NIST AI RMF Playbook — governance and oversight examples
 - Published board-level AI-incident post-mortems (public filings,
-  regulator enforcement actions)
-  <!-- needs-research: assemble a current reading list of 3-5
-  publicly documented AI incidents with board-level fallout -->
+  regulator enforcement actions) — e.g., EEOC v. iTutorGroup
+  ($365K consent decree, Sept 2023, first EEOC AI-hiring
+  settlement); Air Canada v. Moffatt (BC Civil Resolution Tribunal,
+  Feb 2024, chatbot hallucination held binding); Zillow Offers
+  shutdown (Nov 2021, >$500M in writedowns tied to pricing-model
+  error)
 
 **Scenario:** A production AI system makes a visibly biased decision
 that reaches a regulator *and* the press. You have 90 minutes before
@@ -454,9 +456,12 @@ using the "so what?" test at every slide.
   applications, embedded vendor AI, foundation-model APIs
 - Existing operational-risk, model-risk, privacy, and security
   programs — none built for AI
-- EU AI Act phased obligations coming into force on a known schedule
-  <!-- needs-research: cite the current phased-entry-into-application
-  dates for EU AI Act obligations -->
+- EU AI Act phased obligations coming into force on a known
+  schedule (entry into force 1 Aug 2024; prohibited-practices
+  and AI-literacy rules from 2 Feb 2025; GPAI model obligations
+  from 2 Aug 2025; most remaining obligations from 2 Aug 2026;
+  Annex III high-risk obligations tied to embedded products
+  from 2 Aug 2027)
 
 **Your Role:** Senior AI infrastructure architect, chairing (or
 co-chairing with General Counsel) the AI governance committee.
@@ -495,9 +500,12 @@ co-chairing with General Counsel) the AI governance committee.
   center summarization, draft credit-decision explanations,
   marketing personalization)
 - Model Risk Management (MRM) team argues GenAI is "out of scope"
-  of SR 11-7; the regulator disagrees
-  <!-- needs-research: cite public supervisory communications from
-  Federal Reserve / OCC on GenAI and SR 11-7 scope -->
+  of SR 11-7; the agencies' April 2026 interagency replacement
+  (SR 26-2 / OCC Bulletin 2026-13 / FDIC FIL-15-2026) explicitly
+  excludes generative and agentic AI from the revised model risk
+  framework, so the MRM team must decide how to govern GenAI under
+  adjacent operational-risk and consumer-protection regimes rather
+  than treat it as unregulated
 
 **Your Role:** Senior architect partnering with the Chief Model Risk
 Officer to extend MRM to GenAI.
@@ -652,9 +660,8 @@ tiering, and the same control vocabulary.
    - NIST AI 600-1 — *Generative AI Profile*
    - ISO/IEC 42001:2023 — *Information technology — Artificial
      intelligence — Management system*
-   - EU AI Act (consolidated text, Official Journal)
-     <!-- needs-research: lock the citation to the published OJ
-     reference -->
+   - EU AI Act — Regulation (EU) 2024/1689, OJ L, 12.7.2024
+     (consolidated text on EUR-Lex, CELEX 32024R1689)
 
 2. **Foundational articles and guidance**
    - SR 11-7 / OCC 2011-12 — "Guidance on Model Risk Management"
@@ -665,9 +672,8 @@ tiering, and the same control vocabulary.
 ### Supplementary Resources
 
 - COSO: *Enterprise Risk Management — Integrating with Strategy
-  and Performance*
-  <!-- needs-research: confirm current edition and any AI
-  supplement -->
+  and Performance* (2017 edition; COSO has not published an
+  AI-specific supplement)
 - FDA — AI/ML-enabled SaMD action plan and PCCP guidance
 - EEOC — guidance on algorithmic hiring tools
 - NYC Local Law 144 — automated employment decision tools
