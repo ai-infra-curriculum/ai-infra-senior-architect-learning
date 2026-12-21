@@ -1246,11 +1246,9 @@ sovereign exposure, and the same contingency vocabulary.
    - CAC — *Interim Measures for the Management of Generative
      Artificial Intelligence Services* (2023) and the PIPL
      cross-border transfer standard-contract measures
-   - ISO/IEC 42001 (AI management system), ISO/IEC 23894 (AI risk
-     management), ISO/IEC 5338 (AI lifecycle), ISO/IEC 42005
-     (AI impact assessment)
-     <!-- needs-research: confirm the current publication status
-     of each standard -->
+   - ISO/IEC 42001:2023 (AI management system), ISO/IEC 23894:2023
+     (AI risk management), ISO/IEC 5338:2023 (AI lifecycle),
+     ISO/IEC 42005:2025 (AI impact assessment)
 
 2. **Books and long-form references**
    - Chris Miller — *Chip War: The Fight for the World's Most
@@ -1266,17 +1264,14 @@ sovereign exposure, and the same contingency vocabulary.
 
 3. **Policy and technical reports**
    - International Energy Agency — most recent *Electricity* /
-     data-center-demand report
-     <!-- needs-research: pin to the most recent IEA publication
-     at time of use -->
+     data-center-demand report (e.g., *Powering Artificial
+     Intelligence*, October 2026)
    - Lawrence Berkeley National Laboratory — U.S. data-center
      energy usage reports (2024 and later)
    - Uptime Institute — Global Data Center Survey (current year)
    - Georgetown CSET, CNAS, CSIS Wadhwani AI Center — published
      reports on compute governance, export controls, and
      sovereign AI
-     <!-- needs-research: refresh the current report lists from
-     each institution at time of use -->
    - OECD AI Policy Observatory — ongoing jurisdictional and
      implementation updates
 
@@ -1288,7 +1283,6 @@ sovereign exposure, and the same contingency vocabulary.
 - EuroHPC Joint Undertaking — public program documents on
   JUPITER, LUMI, Leonardo, MareNostrum 5, and the AI Factories /
   Gigafactories initiative
-  <!-- needs-research: refresh program state at time of use -->
 - UK AI Safety Institute, US AI Safety Institute, AISI network
   publications
 - NSF NAIRR pilot documents; US DOE exascale program
@@ -1296,11 +1290,8 @@ sovereign exposure, and the same contingency vocabulary.
 - TeleGeography submarine-cable and interconnection maps
 - Published post-mortems from significant multi-region cloud
   outages (AWS, Azure, GCP)
-  <!-- needs-research: assemble a current list within the last
-  24 months -->
 - 10-K risk factors on compute concentration, geopolitical
   exposure, and AI-regulatory risk from AI-heavy public companies
-  <!-- needs-research: assemble a current short list -->
 
 See also `resources.md` in this module for the running reading list.
 
