@@ -239,15 +239,17 @@ hypothetical executive-leadership initiative.
 **Readings:**
 - John Kotter: *Leading Change* (HBR, 1996) — or the 1995 HBR article
   "Leading Change: Why Transformation Efforts Fail"
-- Prosci: ADKAR model overview <!-- needs-research: cite canonical Prosci source -->
+- Jeff Hiatt: *ADKAR: A Model for Change in Business, Government and our Community* (Prosci Learning Center Publications, 2006)
 - Satya Nadella: *Hit Refresh* (growth-mindset transformation at Microsoft)
 
 **Case Study:** Microsoft's cultural and strategic transformation under
 Satya Nadella. The narrative arc from mobile-and-cloud-first (2014) to
 the current AI positioning is a decade-long leadership case in sustained
-communication, coalition, and culture change. <!-- needs-research:
-pull specific internal-communication practices from published Nadella
-interviews / Hit Refresh rather than secondary sources -->
+communication, coalition, and culture change. For specific internal
+practices (the day-one all-employee email, weekly senior-leadership-team
+reviews, cadenced growth-mindset messaging), work from *Hit Refresh*
+and Nadella's own earnings-call and memo transcripts rather than
+secondary accounts.
 
 **Exercise:** 3-year organizational-change roadmap with quarterly
 milestones. See `exercises/exercise-04-roadmap.md`.
@@ -318,7 +320,7 @@ What is the gap, and what is your plan to close it?
 - CEO transition in 2014 after a decade of stagnation
 - Mobile-and-cloud-first repositioning, then AI-first
 - Cultural reset around "growth mindset" and empathy
-- $10B+ OpenAI partnership and subsequent product integration <!-- needs-research: confirm cumulative publicly disclosed investment figure and dates -->
+- ~$13B cumulative OpenAI investment disclosed across 2019–2024 ($1B in 2019, ~$10B announced January 2023, ~$2B additional in 2024) and subsequent product integration
 
 **Your Role:** Imagine you are the senior AI infrastructure architect
 inside Microsoft in 2016, briefing Satya on a multi-year platform bet.
